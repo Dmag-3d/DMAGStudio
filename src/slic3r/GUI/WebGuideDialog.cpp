@@ -658,7 +658,7 @@ bool GuideFrame::IsFirstUse()
 
 int GuideFrame::SaveProfile()
 {
-    // SoftFever: don't collect info
+    // DMAG 3D: don't collect info
     //privacy
     // if (PrivacyUse == true) {
     //     m_MainPtr->app_config->set(std::string(m_SectionName.mb_str()), "privacyuse", "1");

@@ -3959,7 +3959,7 @@ void TabFilament::add_filament_overrides_page()
                                         "filament_retract_before_wipe",
                                         "filament_long_retractions_when_cut",
                                         "filament_retraction_distances_when_cut"
-                                        //SoftFever
+                                        //DMAG 3D
                                         // "filament_seam_gap"
                                      })
         append_retraction_option(opt_key, extruder_idx);
@@ -4085,7 +4085,7 @@ void TabFilament::update_filament_overrides_page(const DynamicPrintConfig* print
                                             "filament_retract_before_wipe",
                                             "filament_long_retractions_when_cut",
                                             "filament_retraction_distances_when_cut"
-                                            //SoftFever
+                                            //DMAG 3D
                                             // "filament_seam_gap"
                                         };
 
@@ -5788,11 +5788,11 @@ void TabPrinter::toggle_options()
     if (m_active_page->title() == L("Basic information")) {
         const auto &printer_cfg = m_preset_bundle->printers.get_edited_preset().config;
 
-        // SoftFever: hide BBL specific settings
+        // DMAG 3D: hide BBL specific settings
         for (auto el : {"scan_first_layer", "bbl_calib_mark_logo", "bbl_use_printhost"})
             toggle_line(el, is_BBL_printer);
 
-        // SoftFever: hide non-BBL settings
+        // DMAG 3D: hide non-BBL settings
         for (auto el : {"use_firmware_retraction", "use_relative_e_distances", "support_multi_bed_types", "pellet_modded_printer", "bed_mesh_max", "bed_mesh_min", "bed_mesh_probe_distance", "adaptive_bed_mesh_margin", "thumbnails"})
           toggle_line(el, !is_BBL_printer);
 
@@ -5813,7 +5813,7 @@ void TabPrinter::toggle_options()
     if (m_active_page->title() == L("Multimaterial")) {
         const bool supports_wipe_tower_2 = !is_BBL_printer && m_config->opt_enum<WipeTowerType>("wipe_tower_type") == WipeTowerType::Type2;
         toggle_line("wipe_tower_type", !is_BBL_printer);
-        // SoftFever: hide specific settings for BBL printer
+        // DMAG 3D: hide specific settings for BBL printer
         for (auto el : {
                  "enable_filament_ramming",
                  "cooling_tube_retraction",

@@ -257,7 +257,7 @@ public:
     bool is_BBL_Printer();
     WipeTowerType wipe_tower_type();
 
-    // SoftFever
+    // DMAG 3D
     std::string set_object_info(Print* print);
 
     // append full config to the given string

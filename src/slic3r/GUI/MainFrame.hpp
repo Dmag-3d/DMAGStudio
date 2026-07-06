@@ -357,7 +357,7 @@ public:
     void        refresh_plugin_tips();
     void RunScript(wxString js);
 
-    //SoftFever
+    //DMAG 3D
     void show_device(bool bBBLPrinter);
     void fit_tab_labels(); // ORCA
 

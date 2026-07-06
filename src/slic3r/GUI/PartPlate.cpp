@@ -5991,7 +5991,7 @@ int PartPlateList::rebuild_plates_after_deserialize(std::vector<bool>& previous_
 	int ret = 0;
 
 	BOOST_LOG_TRIVIAL(debug) << __FUNCTION__ << boost::format(": plates count %1%") % m_plate_list.size();
-	// SoftFever: assign plater info first
+	// DMAG 3D: assign plater info first
     for (auto partplate : m_plate_list) {
         partplate->m_plater = this->m_plater;
         partplate->m_partplate_list = this;

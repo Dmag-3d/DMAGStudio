@@ -330,7 +330,7 @@ public:
     void reload_gcode_from_disk();
     void reload_print();
 
-    // SoftFever
+    // DMAG 3D
     void calib_pa(const Calib_Params& params);
     //ORCA: Add pattern parameter to calib_flowrate
     void calib_flowrate(bool is_linear, int pass, InfillPattern pattern = ipArchimedeanChords);

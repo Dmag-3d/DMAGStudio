@@ -200,7 +200,7 @@ struct PrintInstance
     
     BoundingBoxf3   get_bounding_box() const;
     Polygon get_convex_hull_2d();
-    // SoftFever
+    // DMAG 3D
     // 
     // instance id
     size_t               id;
@@ -464,7 +464,7 @@ public:
     // BBS: returns 1-based indices of extruders used to print the first layer wall of objects
     std::vector<int>            object_first_layer_wall_extruders;
 
-    // SoftFever
+    // DMAG 3D
     size_t get_id() const { return m_id; }
     void set_id(size_t id) { m_id = id; }
 
@@ -576,7 +576,7 @@ private:
     PrintObject*                            m_shared_object{ nullptr };
 
     
-    // SoftFever
+    // DMAG 3D
     // 
     // object id
     size_t               m_id;
@@ -1080,7 +1080,7 @@ public:
     // Return 4 wipe tower corners in the world coordinates (shifted and rotated), including the wipe tower brim.
     Points first_layer_wipe_tower_corners(bool check_wipe_tower_existance=true) const;
 
-    //SoftFever
+    //DMAG 3D
     bool &is_BBL_printer() { return m_isBBLPrinter; }
     const bool is_BBL_printer() const { return m_isBBLPrinter; }
     WipeTowerType wipe_tower_type() const { return is_BBL_printer() ? WipeTowerType::Type1 : m_config.wipe_tower_type.value; }
@@ -1153,7 +1153,7 @@ private:
     PrintObjectPtrs                         m_objects;
     PrintRegionPtrs                         m_print_regions;
     
-    //SoftFever
+    //DMAG 3D
     bool m_isBBLPrinter;
 
     // Ordered collections of extrusion paths to build skirt loops and brim.
@@ -1199,7 +1199,7 @@ private:
     
     std::vector<std::set<int>> m_geometric_unprintable_filaments;
 
-    //SoftFever: calibration
+    //DMAG 3D: calibration
     Calib_Params m_calib_params;
 
     bool m_need_check_multi_filaments_compatibility{true};
