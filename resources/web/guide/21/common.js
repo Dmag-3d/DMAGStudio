@@ -243,7 +243,11 @@ function CreateVendorBlock(vendorName)
 		alt = "Custom Printer";
 	if( alt == "Other")
 		alt = "Orca colosseum";
-	
+	if( alt == "Elegoo")
+		alt = "Pulsar Series";
+	if( alt == "Sovol")
+		alt = "Vajra Series";
+
 	return 	'<div class="OneVendorBlock" Vendor="' + vendorName + '">' +
 			'	<div class="BlockBanner">' +
 			'		<a>' + alt + '</a>' +

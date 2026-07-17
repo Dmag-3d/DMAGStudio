@@ -1,9 +1,9 @@
 {
 	"type": "filament",
-	"name": "Sovol SV08 PETG",
+	"name": "DMAG Vajra 350 PETG",
 	"inherits": "Generic PETG @System",
 	"from": "system",
-	"setting_id": "CWd7KULbXvJeTTEy",
+	"setting_id": "DQ3Z6K48mSXOYCa6",
 	"filament_id": "GFL99",
 	"instantiation": "true",
 	"filament_flow_ratio": [
@@ -67,9 +67,10 @@
 		"0.4"
 	],
 	"compatible_printers": [
-		"Sovol SV08 0.2 nozzle",
-		"Sovol SV08 0.4 nozzle",
-		"Sovol SV08 0.6 nozzle",
-		"Sovol SV08 0.8 nozzle"
-	]
+		"DMAG Vajra 350 0.2 nozzle",
+		"DMAG Vajra 350 0.4 nozzle",
+		"DMAG Vajra 350 0.6 nozzle",
+		"DMAG Vajra 350 0.8 nozzle"
+	],
+	"renamed_from": "Sovol SV08 PETG"
 }

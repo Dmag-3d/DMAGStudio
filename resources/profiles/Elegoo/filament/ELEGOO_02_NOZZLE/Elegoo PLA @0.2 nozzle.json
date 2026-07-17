@@ -1,20 +1,17 @@
 {
-	"type": "filament",
-	"name": "Elegoo PLA @0.2 nozzle",
-	"from": "system",
-	"setting_id": "g5M60iK3oBpmDv68",
-	"instantiation": "true",
-	"inherits": "Elegoo PLA @base",
-	"filament_max_volumetric_speed": [
-		"3.2"
-	],
-	"compatible_printers": [
-		"Elegoo Neptune 4 0.2 nozzle",
-		"Elegoo Neptune 4 Pro 0.2 nozzle",
-		"Elegoo Neptune 4 Plus 0.2 nozzle",
-		"Elegoo Neptune 4 Max 0.2 nozzle",
-		"Elegoo Neptune 3 Pro 0.2 nozzle",
-		"Elegoo Neptune 3 Plus 0.2 nozzle",
-		"Elegoo Neptune 3 Max 0.2 nozzle"
-	]
+    "type": "filament",
+    "name": "DMAG PLA @0.2 nozzle",
+    "from": "system",
+    "setting_id": "d4Wlc5DwQG2CGFAG",
+    "instantiation": "true",
+    "inherits": "Elegoo PLA @base",
+    "filament_max_volumetric_speed": [
+        "3.2"
+    ],
+    "compatible_printers": [
+        "DMAG Pulsar 250 0.2 nozzle",
+        "DMAG Pulsar 300 0.2 nozzle",
+        "DMAG Pulsar 400 0.2 nozzle"
+    ],
+    "renamed_from": "Elegoo PLA @0.2 nozzle"
 }

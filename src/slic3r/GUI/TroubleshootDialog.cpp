@@ -127,23 +127,19 @@ TroubleshootDialog::TroubleshootDialog()
     // LEFT SIZER //////////////////////
 
     // HEADER
-    m_logo            = ScalableBitmap(this, is_dark ? "OrcaSlicer_horizontal_dark" : "OrcaSlicer_horizontal_light", 64);
+    m_logo            = ScalableBitmap(this, is_dark ? "DMAGStudio_horizontal_dark" : "DMAGStudio_horizontal_light", 64);
     m_header_logo     = new wxStaticBitmap(this, wxID_ANY, m_logo.bmp());
     auto logo_line    = new wxPanel(this, wxID_ANY, wxDefaultPosition, wxSize(-1, FromDIP(2)));
     logo_line->SetBackgroundColour(StateColor::darkModeColorFor(wxColour("#009687")));
-    auto version      = new Label(this, wxString(DMAG 3D_VERSION), wxALIGN_CENTRE_HORIZONTAL);
+    auto version      = new Label(this, wxString(SLIC3R_VERSION), wxALIGN_CENTRE_HORIZONTAL);
     wxFont version_font = GetFont();
     version_font = version_font.Scaled(1.65f); // SetPointSize(18) not works on macOS because it uses a 72 PPI reference
     version->SetFont(version_font);
     version->SetForegroundColour(StateColor::darkModeColorFor(wxColour("#363636")));
 
+    // DMAG Studio: no public source repository to link the build hash to.
     auto build = new Button(this, wxString(GIT_COMMIT_HASH));
     build->SetStyle(ButtonStyle::Regular, ButtonType::Window);
-    auto hash_url = "https://github.com/OrcaSlicer/OrcaSlicer/commit/" + wxString(GIT_COMMIT_HASH);
-    build->SetToolTip(hash_url);
-    build->Bind(wxEVT_BUTTON, [hash_url](wxCommandEvent &e) {
-         wxLaunchDefaultBrowser(hash_url);
-    });
 
     // SYSTEM INFO
     auto sys_info_lines = [this](bool show_sys) {
@@ -233,29 +229,8 @@ TroubleshootDialog::TroubleshootDialog()
     info_desc_sizer->Add(info_desc_2, 0, wxEXPAND | wxBOTTOM, FromDIP(8));
     info_desc_sizer->Add(info_desc_3, 0, wxEXPAND);
 
+    // DMAG Studio: no public issue tracker to open; the hyperlink is left unbound.
     auto link_report  = new HyperLink(this, _L("Report issue") + " ");
-    link_report->Bind(wxEVT_LEFT_DOWN, [this](wxMouseEvent &e) {
-        auto encodeStr = [](const wxString& text) {
-            wxString out;
-            const wxScopedCharBuffer utf8 = text.utf8_str();
-            for (const unsigned char* p = (const unsigned char*)utf8.data(); *p; ++p) {
-                unsigned char c = *p;
-                if (isalnum(c) || c == '-' || c == '_' || c == '.' || c == '~')
-                    out += (wxChar)c;
-                else
-                    out += wxString::Format(wxT("%%%02X"), c);
-            }
-            return out;
-        };
-
-        wxString url = "https://github.com/OrcaSlicer/OrcaSlicer/issues/new?template=bug_report.yml";
-        wxString os = GetOStype();
-        if(!os.IsEmpty())
-            url += "&os_type=%22" + os +"%22";
-        url += "&version="     + encodeStr(wxString(DMAG 3D_VERSION));
-        url += "&os_version="  + encodeStr(GetOSinfo());
-        wxLaunchDefaultBrowser(url);
-    });
 
     auto pack_btn = new Button(this, _L("Pack") + "...");
     pack_btn->SetStyle(ButtonStyle::Regular, ButtonType::Parameter);
@@ -370,7 +345,7 @@ wxString TroubleshootDialog::GetTimestamp()
 wxString TroubleshootDialog::GetSysInfoAll()
 {
     wxString info;
-    info += "Version   :  " + wxString(DMAG 3D_VERSION) + "\n"
+    info += "Version   :  " + wxString(SLIC3R_VERSION) + "\n"
           + "Build     :  " + wxString(GIT_COMMIT_HASH)   + "\n"
           + "Package   :  " + GetPackageType() + "\n"
           + "Platform  :  " + GetOSinfo()      + "\n"
@@ -965,7 +940,7 @@ void TroubleshootDialog::RebuildSystemProfiles()
     
     MessageDialog msg(this,
         _L("Restart Required") + "\n" +
-        _L("Please make sure any instances of OrcaSlicer are not running") + "\n" +
+        _L("Please make sure any instances of DMAG Studio are not running") + "\n" +
         _L("Do you want to continue?")
         , wxString(SLIC3R_APP_FULL_NAME), wxICON_QUESTION | wxOK | wxCANCEL
     );

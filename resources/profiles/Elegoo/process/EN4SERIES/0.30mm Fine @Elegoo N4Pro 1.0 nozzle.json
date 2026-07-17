@@ -1,9 +1,10 @@
 {
-	"type": "process",
-	"name": "0.30mm Fine @Elegoo N4Pro 1.0 nozzle",
-	"from": "system",
-	"inherits": "0.50mm Standard @Elegoo N4Pro 1.0 nozzle",
-	"setting_id": "Fs44Eg0QxZTwNB4i",
-	"instantiation": "true",
-	"layer_height": "0.3"
+    "type": "process",
+    "name": "0.30mm Fine @DMAG Pulsar 250 1.0 nozzle",
+    "from": "system",
+    "inherits": "0.50mm Standard @DMAG Pulsar 250 1.0 nozzle",
+    "setting_id": "LPYUT7iVSRBzBDvu",
+    "instantiation": "true",
+    "layer_height": "0.3",
+    "renamed_from": "0.30mm Fine @Elegoo N4Pro 1.0 nozzle"
 }

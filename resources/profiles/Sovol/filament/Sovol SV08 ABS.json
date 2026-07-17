@@ -1,9 +1,9 @@
 {
 	"type": "filament",
-	"name": "Sovol SV08 ABS",
+	"name": "DMAG Vajra 350 ABS",
 	"inherits": "Generic ABS @System",
 	"from": "system",
-	"setting_id": "nq4vvrWqKjWKELEz",
+	"setting_id": "AQa4Jj6oOpva2vGs",
 	"filament_id": "GFL99",
 	"instantiation": "true",
 	"filament_flow_ratio": [
@@ -70,9 +70,10 @@
 		"100"
 	],
 	"compatible_printers": [
-		"Sovol SV08 0.2 nozzle",
-		"Sovol SV08 0.4 nozzle",
-		"Sovol SV08 0.6 nozzle",
-		"Sovol SV08 0.8 nozzle"
-	]
+		"DMAG Vajra 350 0.2 nozzle",
+		"DMAG Vajra 350 0.4 nozzle",
+		"DMAG Vajra 350 0.6 nozzle",
+		"DMAG Vajra 350 0.8 nozzle"
+	],
+	"renamed_from": "Sovol SV08 ABS"
 }

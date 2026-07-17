@@ -49,3 +49,15 @@ internal_docs/
 # Python bytecode
 __pycache__/
 *.pyc
+# DMAG Studio Release Files
+release/
+.build_logs/
+.build_tmp/
+*.exe
+
+# Visual Studio
+.vs/
+x64/
+Debug/
+Release/
+out/

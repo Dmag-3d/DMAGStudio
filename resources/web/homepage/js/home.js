@@ -8,10 +8,10 @@ function OnInit()
 	//-----Official-----
     TranslatePage();
 
-	SendMsg_GetLoginInfo();
-	SendMsg_GetBambuLoginInfo();
+	// SendMsg_GetLoginInfo();
+	// SendMsg_GetBambuLoginInfo();
 	SendMsg_GetRecentFile();
-	SendMsg_GetStaffPick();
+	// SendMsg_GetStaffPick();
 }
 
 //------最佳打开文件的右键菜单功能----------

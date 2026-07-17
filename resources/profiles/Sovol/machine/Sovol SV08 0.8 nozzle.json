@@ -1,11 +1,11 @@
 {
 	"type": "machine",
-	"name": "Sovol SV08 0.8 nozzle",
+	"name": "DMAG Vajra 350 0.8 nozzle",
 	"inherits": "fdm_machine_common",
 	"from": "system",
-	"setting_id": "Isk4WSQ4RH23P3Wy",
+	"setting_id": "yRAN7pSV7HIg1jeK",
 	"instantiation": "true",
-	"printer_model": "Sovol SV08",
+	"printer_model": "DMAG Vajra 350",
 	"default_print_profile": "0.20mm Standard @Sovol SV08 0.8 nozzle",
 	"printer_variant": "0.8",
 	"nozzle_diameter": [

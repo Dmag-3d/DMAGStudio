@@ -4,7 +4,7 @@
 	"model_id": "Elegoo-N4",
 	"nozzle_diameter": "0.4;0.2;0.6;0.8;1.0",
 	"machine_tech": "FFF",
-	"family": "Elegoo",
+	"family": "Pulsar Series",
 	"bed_model": "elegoo_neptune_pro_buildplate_model.stl",
 	"bed_texture": "elegoo_neptune_buildplate_texture.svg",
 	"hotend_model": "",

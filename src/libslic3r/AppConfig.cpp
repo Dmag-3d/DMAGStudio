@@ -370,11 +370,14 @@ void AppConfig::set_defaults()
     }
 
     // Orca
+    // DMAG Studio is an offline commercial application: default new configs to stealth
+    // mode (disables Orca/Bambu Cloud sync, login, and related network features) and hide
+    // the home-screen login panel, so a fresh install never reaches out to the internet.
     if (get("stealth_mode").empty()) {
-        set_bool("stealth_mode", false);
+        set_bool("stealth_mode", true);
     }
     if (get("hide_login_side_panel").empty()) {
-        set_bool("hide_login_side_panel", false);
+        set_bool("hide_login_side_panel", true);
     }
     if (get("allow_abnormal_storage").empty()) {
         set_bool("allow_abnormal_storage", false);
@@ -422,7 +425,8 @@ void AppConfig::set_defaults()
     }
 
     if (get("show_shared_profiles_notification").empty()) {
-        set_bool("show_shared_profiles_notification", true);
+        // DMAG Studio: the Orca Cloud shared-profiles notification is removed; default off.
+        set_bool("show_shared_profiles_notification", false);
     }
 
     if (get("auto_calculate_flush").empty()){

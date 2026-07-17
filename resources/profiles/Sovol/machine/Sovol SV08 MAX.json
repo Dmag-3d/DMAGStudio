@@ -1,10 +1,10 @@
 {
 	"type": "machine_model",
-	"name": "Sovol SV08 MAX",
+	"name": "DMAG Vajra 500",
 	"model_id": "Sovol-SV08 MAX",
 	"nozzle_diameter": "0.4;0.6;0.8",
 	"machine_tech": "FFF",
-	"family": "Sovol",
+	"family": "Vajra Series",
 	"bed_model": "sovol_sv08_max_buildplate_model.stl",
 	"bed_texture": "sovol_sv08_max_buildplate_texture.svg",
 	"hotend_model": "",

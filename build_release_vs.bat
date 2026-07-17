@@ -27,54 +27,12 @@ if "%USE_NINJA%"=="1" (
     goto :generator_ready
 )
 
-@REM Detect Visual Studio version using msbuild
-echo Detecting Visual Studio version using msbuild...
+echo Using Visual Studio 2026
 
-@REM Try to get MSBuild version - the output format varies by VS version
-set VS_MAJOR=
-for /f "tokens=*" %%i in ('msbuild -version 2^>^&1 ^| findstr /r "^[0-9][0-9]*\.[0-9][0-9]*\.[0-9][0-9]*"') do (
-    for /f "tokens=1 delims=." %%a in ("%%i") do set VS_MAJOR=%%a
-    set MSBUILD_OUTPUT=%%i
-    goto :version_found
-)
+set VS_VERSION=2026
+set CMAKE_GENERATOR="Visual Studio 18 2026"
 
-@REM Alternative method for newer MSBuild versions
-if "%VS_MAJOR%"=="" (
-    for /f "tokens=*" %%i in ('msbuild -version 2^>^&1 ^| findstr /r "[0-9][0-9]*\.[0-9][0-9]*\.[0-9][0-9]*"') do (
-        for /f "tokens=1 delims=." %%a in ("%%i") do set VS_MAJOR=%%a
-        set MSBUILD_OUTPUT=%%i
-        goto :version_found
-    )
-)
-
-:version_found
-echo MSBuild version detected: %MSBUILD_OUTPUT%
-echo Major version: %VS_MAJOR%
-
-if "%VS_MAJOR%"=="" (
-    echo Error: Could not determine Visual Studio version from msbuild
-    echo Please ensure Visual Studio and MSBuild are properly installed
-    exit /b 1
-)
-
-if "%VS_MAJOR%"=="16" (
-    set VS_VERSION=2019
-    set CMAKE_GENERATOR="Visual Studio 16 2019"
-) else if "%VS_MAJOR%"=="17" (
-    set VS_VERSION=2022
-    set CMAKE_GENERATOR="Visual Studio 17 2022"
-) else if "%VS_MAJOR%"=="18" (
-    set VS_VERSION=2026
-    set CMAKE_GENERATOR="Visual Studio 18 2026"
-) else (
-    echo Error: Unsupported Visual Studio version: %VS_MAJOR%
-    echo Supported versions: VS2019 (16.x^), VS2022 (17.x^), VS2026 (18.x^)
-    exit /b 1
-)
-
-echo Detected Visual Studio %VS_VERSION% (version %VS_MAJOR%)
-echo Using CMake generator: %CMAKE_GENERATOR%
-
+echo Generator: %CMAKE_GENERATOR%
 :generator_ready
 
 @REM Pack deps

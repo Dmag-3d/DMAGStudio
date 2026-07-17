@@ -1,12 +1,12 @@
 {
 	"type": "machine",
-	"name": "Elegoo Neptune 4 Max 0.4 nozzle",
+	"name": "DMAG Pulsar 400 0.4 nozzle",
 	"from": "system",
-	"setting_id": "Ie1QF4p1mjA7QqZf",
+	"setting_id": "9g5CIHpQ3QIjgU1k",
 	"instantiation": "true",
 	"inherits": "Elegoo Neptune 4 0.4 nozzle",
 	"host_type": "elegoolink",
-	"printer_model": "Elegoo Neptune 4 Max",
+	"printer_model": "DMAG Pulsar 400",
 	"default_print_profile": "0.20mm Standard @Elegoo N4Max 0.4 nozzle",
 	"nozzle_diameter": [
 		"0.4"

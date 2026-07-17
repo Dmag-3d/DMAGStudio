@@ -1,8 +1,8 @@
 {
 	"type": "filament",
 	"filament_id": "GFL99",
-	"setting_id": "kcFykpuuxMy7KwNu",
-	"name": "Generic PLA @Sovol SV08 MAX",
+	"setting_id": "VXOXH43wufv5ELiB",
+	"name": "Generic PLA @DMAG Vajra 500",
 	"from": "system",
 	"instantiation": "true",
 	"inherits": "Generic PLA @System",
@@ -13,9 +13,9 @@
 		"21"
 	],
 	"compatible_printers": [
-		"Sovol SV08 MAX 0.4 nozzle",
-		"Sovol SV08 MAX 0.6 nozzle",
-		"Sovol SV08 MAX 0.8 nozzle"
+		"DMAG Vajra 500 0.4 nozzle",
+		"DMAG Vajra 500 0.6 nozzle",
+		"DMAG Vajra 500 0.8 nozzle"
 	],
 	"nozzle_temperature_initial_layer": [
 		"250"
@@ -70,5 +70,6 @@
 		"0"
 	],
 	"during_print_exhaust_fan_speed": "50%",
-	"complete_print_exhaust_fan_speed": "50%"
+	"complete_print_exhaust_fan_speed": "50%",
+	"renamed_from": "Generic PLA @Sovol SV08 MAX"
 }

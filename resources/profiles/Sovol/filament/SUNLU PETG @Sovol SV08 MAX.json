@@ -1,8 +1,8 @@
 {
 	"type": "filament",
 	"filament_id": "GFL99",
-	"setting_id": "x68SPQCqVacBSGd5",
-	"name": "SUNLU PETG @Sovol SV08 MAX",
+	"setting_id": "EGG2Ppa995OEvZY6",
+	"name": "SUNLU PETG @DMAG Vajra 500",
 	"from": "system",
 	"instantiation": "true",
 	"inherits": "Generic PETG @System",
@@ -75,8 +75,9 @@
 	"during_print_exhaust_fan_speed": "50",
 	"complete_print_exhaust_fan_speed": "50",
 	"compatible_printers": [
-		"Sovol SV08 MAX 0.4 nozzle",
-		"Sovol SV08 MAX 0.6 nozzle",
-		"Sovol SV08 MAX 0.8 nozzle"
-	]
+		"DMAG Vajra 500 0.4 nozzle",
+		"DMAG Vajra 500 0.6 nozzle",
+		"DMAG Vajra 500 0.8 nozzle"
+	],
+	"renamed_from": "SUNLU PETG @Sovol SV08 MAX"
 }
