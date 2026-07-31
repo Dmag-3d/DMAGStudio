@@ -1,0 +1,13 @@
+{
+	"type": "filament",
+	"name": "Bambu PA6-CF @DMAG Nova 0.4+0.6+0.8 nozzle",
+	"inherits": "Bambu PA6-CF @base",
+	"from": "system",
+	"setting_id": "GFSN05_00",
+	"instantiation": "true",
+	"compatible_printers": [
+		"DMAG Nova 0.4 nozzle",
+		"DMAG Nova 0.6 nozzle",
+		"DMAG Nova 0.8 nozzle"
+	]
+}

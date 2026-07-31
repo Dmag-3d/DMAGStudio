@@ -1,0 +1,28 @@
+{
+	"type": "filament",
+	"name": "Generic PETG @DMAG Nova 0.4+0.6+0.8 nozzle",
+	"inherits": "Generic PETG @base",
+	"from": "system",
+	"setting_id": "GFSG99_03",
+	"instantiation": "true",
+	"filament_max_volumetric_speed": [
+		"8"
+	],
+	"hot_plate_temp": [
+		"80"
+	],
+	"hot_plate_temp_initial_layer": [
+		"80"
+	],
+	"textured_plate_temp": [
+		"80"
+	],
+	"textured_plate_temp_initial_layer": [
+		"80"
+	],
+	"compatible_printers": [
+		"DMAG Nova 0.4 nozzle",
+		"DMAG Nova 0.6 nozzle",
+		"DMAG Nova 0.8 nozzle"
+	]
+}

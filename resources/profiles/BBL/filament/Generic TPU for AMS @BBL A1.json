@@ -1,0 +1,28 @@
+{
+	"type": "filament",
+	"name": "Generic TPU for AMS @DMAG Nova 0.4+0.6+0.8 nozzle",
+	"inherits": "Generic TPU for AMS @base",
+	"from": "system",
+	"setting_id": "GFSU98_02",
+	"instantiation": "true",
+	"fan_cooling_layer_time": [
+		"40"
+	],
+	"fan_max_speed": [
+		"50"
+	],
+	"fan_min_speed": [
+		"10"
+	],
+	"overhang_fan_threshold": [
+		"25%"
+	],
+	"slow_down_layer_time": [
+		"10"
+	],
+	"compatible_printers": [
+		"DMAG Nova 0.4 nozzle",
+		"DMAG Nova 0.6 nozzle",
+		"DMAG Nova 0.8 nozzle"
+	]
+}

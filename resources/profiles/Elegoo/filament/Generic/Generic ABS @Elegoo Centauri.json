@@ -1,0 +1,14 @@
+{
+	"type": "filament",
+	"name": "Generic ABS @DMAG Pulsar V2 Storm 250",
+	"inherits": "Generic ABS @base",
+	"from": "system",
+	"setting_id": "xrKluVQuISBlBUu1",
+	"instantiation": "true",
+	"compatible_printers": [
+		"DMAG Pulsar V2 Storm 250 0.4 nozzle",
+		"DMAG Pulsar V2 Storm 250 0.6 nozzle",
+		"DMAG Pulsar V2 Storm 250 0.8 nozzle"
+	],
+	"renamed_from": "Generic ABS @Elegoo Centauri"
+}

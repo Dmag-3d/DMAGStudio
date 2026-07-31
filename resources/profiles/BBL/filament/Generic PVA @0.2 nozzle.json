@@ -1,0 +1,16 @@
+{
+	"type": "filament",
+	"name": "Generic PVA @DMAG Nova 250 Series 0.2 nozzle",
+	"inherits": "Generic PVA @base",
+	"from": "system",
+	"setting_id": "GFSS99_00",
+	"instantiation": "true",
+	"filament_max_volumetric_speed": [
+		"0.5"
+	],
+	"compatible_printers": [
+		"DMAG Nova 250 Storm 0.2 nozzle",
+		"DMAG Nova 250 0.2 nozzle",
+		"DMAG Nova Max 0.2 nozzle"
+	]
+}

@@ -1,0 +1,13 @@
+{
+	"type": "filament",
+	"name": "Generic BVOH @DMAG Nova Mini 0.4+0.6+0.8 nozzle",
+	"inherits": "Generic BVOH @base",
+	"from": "system",
+	"setting_id": "GFSS97_01",
+	"instantiation": "true",
+	"compatible_printers": [
+		"DMAG Nova Mini 0.4 nozzle",
+		"DMAG Nova Mini 0.6 nozzle",
+		"DMAG Nova Mini 0.8 nozzle"
+	]
+}

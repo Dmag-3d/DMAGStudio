@@ -1,0 +1,22 @@
+{
+	"type": "filament",
+	"name": "Bambu PA6-GF @DMAG Nova 0.4+0.6+0.8 nozzle",
+	"inherits": "Bambu PA6-GF @base",
+	"from": "system",
+	"setting_id": "GFSN08_02",
+	"instantiation": "true",
+	"filament_max_volumetric_speed": [
+		"10.5"
+	],
+	"nozzle_temperature": [
+		"265"
+	],
+	"nozzle_temperature_initial_layer": [
+		"265"
+	],
+	"compatible_printers": [
+		"DMAG Nova 0.4 nozzle",
+		"DMAG Nova 0.6 nozzle",
+		"DMAG Nova 0.8 nozzle"
+	]
+}

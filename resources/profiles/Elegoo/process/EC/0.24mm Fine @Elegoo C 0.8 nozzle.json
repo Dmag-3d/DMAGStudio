@@ -1,0 +1,14 @@
+{
+	"type": "process",
+	"name": "0.24mm Fine @DMAG Pulsar V2 Storm 250 0.8 nozzle",
+	"inherits": "0.40mm Standard @DMAG Pulsar V2 Storm 250 0.8 nozzle",
+	"from": "system",
+	"setting_id": "HyulASCV51SI9Dgo",
+	"instantiation": "true",
+	"initial_layer_print_height": "0.3",
+	"layer_height": "0.24",
+	"compatible_printers": [
+		"DMAG Pulsar V2 Storm 250 0.8 nozzle"
+	],
+	"renamed_from": "0.24mm Fine @Elegoo C 0.8 nozzle"
+}

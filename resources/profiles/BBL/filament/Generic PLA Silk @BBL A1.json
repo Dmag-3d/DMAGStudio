@@ -1,0 +1,28 @@
+{
+	"type": "filament",
+	"name": "Generic PLA Silk @DMAG Nova 0.4+0.6+0.8 nozzle",
+	"inherits": "Generic PLA Silk @base",
+	"from": "system",
+	"setting_id": "GFSL96_01",
+	"instantiation": "true",
+	"fan_cooling_layer_time": [
+		"80"
+	],
+	"fan_max_speed": [
+		"80"
+	],
+	"fan_min_speed": [
+		"60"
+	],
+	"filament_max_volumetric_speed": [
+		"7.5"
+	],
+	"filament_retraction_length": [
+		"0.5"
+	],
+	"compatible_printers": [
+		"DMAG Nova 0.4 nozzle",
+		"DMAG Nova 0.6 nozzle",
+		"DMAG Nova 0.8 nozzle"
+	]
+}

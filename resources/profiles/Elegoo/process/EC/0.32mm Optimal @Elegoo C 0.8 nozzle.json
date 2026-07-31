@@ -1,0 +1,13 @@
+{
+	"type": "process",
+	"name": "0.32mm Optimal @DMAG Pulsar V2 Storm 250 0.8 nozzle",
+	"inherits": "0.40mm Standard @DMAG Pulsar V2 Storm 250 0.8 nozzle",
+	"from": "system",
+	"setting_id": "HDjwnNiVaWHvhyTX",
+	"instantiation": "true",
+	"layer_height": "0.32",
+	"compatible_printers": [
+		"DMAG Pulsar V2 Storm 250 0.8 nozzle"
+	],
+	"renamed_from": "0.32mm Optimal @Elegoo C 0.8 nozzle"
+}

@@ -1,0 +1,12 @@
+{
+	"type": "machine_model",
+	"name": "DMAG Pulsar V2 Storm 250",
+	"model_id": "Elegoo-C",
+	"nozzle_diameter": "0.4;0.2;0.6;0.8",
+	"machine_tech": "FFF",
+	"family": "Pulsar Series",
+	"bed_model": "elegoo_centuri_buildplate_model.stl",
+	"bed_texture": "elegoo_centuri_buildplate_texture.svg",
+	"hotend_model": "",
+	"default_materials": "DMAG PLA @Pulsar V2 Storm 250;DMAG ABS @Pulsar V2 Storm 250;DMAG ASA @Pulsar V2 Storm 250;DMAG PAHT-CF @Pulsar V2 Storm 250;DMAG PC @Pulsar V2 Storm 250;DMAG PC-FR @Pulsar V2 Storm 250;DMAG PETG @Pulsar V2 Storm 250;DMAG PETG PRO @Pulsar V2 Storm 250;DMAG PETG Translucent @Pulsar V2 Storm 250;DMAG PETG-CF @Pulsar V2 Storm 250;DMAG PETG-GF @Pulsar V2 Storm 250;DMAG PLA Basic @Pulsar V2 Storm 250;DMAG PLA Galaxy @Pulsar V2 Storm 250;DMAG PLA Marble @Pulsar V2 Storm 250;DMAG PLA Matte @Pulsar V2 Storm 250;DMAG PLA PRO @Pulsar V2 Storm 250;DMAG PLA Silk @Pulsar V2 Storm 250;DMAG PLA Sparkle @Pulsar V2 Storm 250;DMAG PLA Wood @Pulsar V2 Storm 250;DMAG PLA+ @Pulsar V2 Storm 250;DMAG Rapid PETG @Pulsar V2 Storm 250;DMAG Rapid PLA+ @Pulsar V2 Storm 250;DMAG Rapid TPU 95A @Pulsar V2 Storm 250;DMAG TPU 95A @Pulsar V2 Storm 250;Generic ABS @DMAG Pulsar V2 Storm 250;Generic ABS-CF @DMAG Pulsar V2 Storm 250;Generic ASA-CF @DMAG Pulsar V2 Storm 250;Generic PA @DMAG;Generic PA6-CF @DMAG;Generic PC @DMAG;Generic PC-CF @DMAG;Generic PET @DMAG Pulsar V2 Storm 250;Generic PET-CF @DMAG Pulsar V2 Storm 250;Generic PETG-CF @DMAG Pulsar V2 Storm 250;Generic PLA @DMAG Pulsar V2 Storm 250"
+}

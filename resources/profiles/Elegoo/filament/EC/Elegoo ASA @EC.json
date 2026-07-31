@@ -1,0 +1,24 @@
+{
+	"type": "filament",
+	"name": "DMAG ASA @Pulsar V2 Storm 250",
+	"inherits": "Elegoo ASA @base",
+	"from": "system",
+	"setting_id": "GTfsmYNl6Sl5FjL7",
+	"instantiation": "true",
+	"pressure_advance": [
+		"0.024"
+	],
+	"nozzle_temperature": [
+		"270"
+	],
+	"nozzle_temperature_initial_layer": [
+		"270"
+	],
+	"compatible_printers": [
+		"DMAG Pulsar V2 Storm 250 0.2 nozzle",
+		"DMAG Pulsar V2 Storm 250 0.4 nozzle",
+		"DMAG Pulsar V2 Storm 250 0.6 nozzle",
+		"DMAG Pulsar V2 Storm 250 0.8 nozzle"
+	],
+	"renamed_from": "Elegoo ASA @EC"
+}

@@ -1,0 +1,16 @@
+{
+	"type": "filament",
+	"name": "Generic PETG @DMAG Nova Mini 0.4+0.6+0.8 nozzle",
+	"inherits": "Generic PETG @base",
+	"from": "system",
+	"setting_id": "GFSG99_00",
+	"instantiation": "true",
+	"filament_max_volumetric_speed": [
+		"8"
+	],
+	"compatible_printers": [
+		"DMAG Nova Mini 0.4 nozzle",
+		"DMAG Nova Mini 0.6 nozzle",
+		"DMAG Nova Mini 0.8 nozzle"
+	]
+}

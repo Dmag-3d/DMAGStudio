@@ -1,0 +1,11 @@
+{
+	"type": "filament",
+	"name": "Generic PETG HF @DMAG Nova Mini 0.2 nozzle",
+	"inherits": "Generic PETG HF @base",
+	"from": "system",
+	"setting_id": "GFSG96_07",
+	"instantiation": "true",
+	"compatible_printers": [
+		"DMAG Nova Mini 0.2 nozzle"
+	]
+}

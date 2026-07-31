@@ -1,0 +1,17 @@
+{
+	"type": "filament",
+	"name": "Generic PLA High Speed @DMAG Nova 250 Series 0.2 nozzle",
+	"inherits": "Generic PLA High Speed @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+	"from": "system",
+	"setting_id": "GFSL95_01",
+	"instantiation": "true",
+	"filament_max_volumetric_speed": [
+		"2",
+		"2"
+	],
+	"compatible_printers": [
+		"DMAG Nova 250 Storm 0.2 nozzle",
+		"DMAG Nova 250 0.2 nozzle",
+		"DMAG Nova Max 0.2 nozzle"
+	]
+}

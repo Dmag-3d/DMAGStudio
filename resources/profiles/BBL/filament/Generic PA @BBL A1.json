@@ -1,0 +1,16 @@
+{
+	"type": "filament",
+	"name": "Generic PA @DMAG Nova 0.4+0.6+0.8 nozzle",
+	"inherits": "Generic PA @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+	"from": "system",
+	"setting_id": "GFSN99_00",
+	"instantiation": "true",
+	"chamber_temperatures": [
+		"0"
+	],
+	"compatible_printers": [
+		"DMAG Nova 0.4 nozzle",
+		"DMAG Nova 0.6 nozzle",
+		"DMAG Nova 0.8 nozzle"
+	]
+}

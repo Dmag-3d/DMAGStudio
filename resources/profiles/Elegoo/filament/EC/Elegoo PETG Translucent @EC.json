@@ -1,0 +1,30 @@
+{
+	"type": "filament",
+	"name": "DMAG PETG Translucent @Pulsar V2 Storm 250",
+	"inherits": "Elegoo PETG @base",
+	"from": "system",
+	"setting_id": "bkdR8uTPqu0nMTMW",
+	"instantiation": "true",
+	"pressure_advance": [
+		"0.024"
+	],
+	"fan_max_speed": [
+		"35"
+	],
+	"filament_max_volumetric_speed": [
+		"10"
+	],
+	"nozzle_temperature": [
+		"255"
+	],
+	"nozzle_temperature_initial_layer": [
+		"255"
+	],
+	"compatible_printers": [
+		"DMAG Pulsar V2 Storm 250 0.2 nozzle",
+		"DMAG Pulsar V2 Storm 250 0.4 nozzle",
+		"DMAG Pulsar V2 Storm 250 0.6 nozzle",
+		"DMAG Pulsar V2 Storm 250 0.8 nozzle"
+	],
+	"renamed_from": "Elegoo PETG Translucent @EC"
+}

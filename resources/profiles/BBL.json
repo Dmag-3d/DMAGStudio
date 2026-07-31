@@ -1,0 +1,2222 @@
+{
+	"name": "Nova Series",
+	"version": "02.04.00.01",
+	"force_update": "0",
+	"description": "Bambu Lab configurations",
+	"machine_model_list": [
+		{
+			"name": "DMAG Nova Mini",
+			"sub_path": "machine/Bambu Lab A1 mini.json"
+		},
+		{
+			"name": "DMAG Nova",
+			"sub_path": "machine/Bambu Lab A1.json"
+		},
+		{
+			"name": "DMAG Nova Max",
+			"sub_path": "machine/Bambu Lab P1S (Nova Max).json"
+		},
+		{
+			"name": "DMAG Nova 250",
+			"sub_path": "machine/Bambu Lab P1S.json"
+		},
+		{
+			"name": "DMAG Nova 250 Storm",
+			"sub_path": "machine/Bambu Lab X1 Carbon.json"
+		}
+	],
+	"process_list": [
+		{
+			"name": "fdm_process_common",
+			"sub_path": "process/fdm_process_common.json"
+		},
+		{
+			"name": "fdm_process_single_common",
+			"sub_path": "process/fdm_process_single_common.json"
+		},
+		{
+			"name": "fdm_process_single_0.06_nozzle_0.2",
+			"sub_path": "process/fdm_process_single_0.06_nozzle_0.2.json"
+		},
+		{
+			"name": "0.06mm Fine @DMAG Nova 0.2 nozzle",
+			"sub_path": "process/0.06mm Fine @BBL A1 0.2 nozzle.json"
+		},
+		{
+			"name": "0.06mm Fine @DMAG Nova Mini 0.2 nozzle",
+			"sub_path": "process/0.06mm Fine @BBL A1M 0.2 nozzle.json"
+		},
+		{
+			"name": "0.06mm High Quality @DMAG Nova 0.2 nozzle",
+			"sub_path": "process/0.06mm High Quality @BBL A1 0.2 nozzle.json"
+		},
+		{
+			"name": "0.06mm High Quality @DMAG Nova Mini 0.2 nozzle",
+			"sub_path": "process/0.06mm High Quality @BBL A1M 0.2 nozzle.json"
+		},
+		{
+			"name": "0.06mm High Quality @DMAG Nova 250 Series 0.2 nozzle",
+			"sub_path": "process/0.06mm High Quality @BBL X1C 0.2 nozzle.json"
+		},
+		{
+			"name": "0.06mm Standard @DMAG Nova 250 Series 0.2 nozzle",
+			"sub_path": "process/0.06mm Standard @BBL X1C 0.2 nozzle.json"
+		},
+		{
+			"name": "fdm_process_single_0.08",
+			"sub_path": "process/fdm_process_single_0.08.json"
+		},
+		{
+			"name": "0.08mm Extra Fine @DMAG Nova 0.4 nozzle",
+			"sub_path": "process/0.08mm Extra Fine @BBL A1.json"
+		},
+		{
+			"name": "0.08mm Extra Fine @DMAG Nova Mini 0.4 nozzle",
+			"sub_path": "process/0.08mm Extra Fine @BBL A1M.json"
+		},
+		{
+			"name": "0.08mm Extra Fine @DMAG Nova 250 Series 0.4 nozzle",
+			"sub_path": "process/0.08mm Extra Fine @BBL X1C.json"
+		},
+		{
+			"name": "fdm_process_single_0.08_nozzle_0.2",
+			"sub_path": "process/fdm_process_single_0.08_nozzle_0.2.json"
+		},
+		{
+			"name": "0.08mm High Quality @DMAG Nova 0.2 nozzle",
+			"sub_path": "process/0.08mm High Quality @BBL A1 0.2 nozzle.json"
+		},
+		{
+			"name": "0.08mm High Quality @DMAG Nova 0.4 nozzle",
+			"sub_path": "process/0.08mm High Quality @BBL A1.json"
+		},
+		{
+			"name": "0.08mm High Quality @DMAG Nova Mini 0.2 nozzle",
+			"sub_path": "process/0.08mm High Quality @BBL A1M 0.2 nozzle.json"
+		},
+		{
+			"name": "0.08mm High Quality @DMAG Nova Mini 0.4 nozzle",
+			"sub_path": "process/0.08mm High Quality @BBL A1M.json"
+		},
+		{
+			"name": "0.08mm High Quality @DMAG Nova 250 Series 0.2 nozzle",
+			"sub_path": "process/0.08mm High Quality @BBL X1C 0.2 nozzle.json"
+		},
+		{
+			"name": "0.08mm High Quality @DMAG Nova 250 Series 0.4 nozzle",
+			"sub_path": "process/0.08mm High Quality @BBL X1C.json"
+		},
+		{
+			"name": "0.08mm Optimal @DMAG Nova 0.2 nozzle",
+			"sub_path": "process/0.08mm Optimal @BBL A1 0.2 nozzle.json"
+		},
+		{
+			"name": "0.08mm Optimal @DMAG Nova Mini 0.2 nozzle",
+			"sub_path": "process/0.08mm Optimal @BBL A1M 0.2 nozzle.json"
+		},
+		{
+			"name": "0.08mm Standard @DMAG Nova 250 Series 0.2 nozzle",
+			"sub_path": "process/0.08mm Standard @BBL X1C 0.2 nozzle.json"
+		},
+		{
+			"name": "fdm_process_single_0.10_nozzle_0.2",
+			"sub_path": "process/fdm_process_single_0.10_nozzle_0.2.json"
+		},
+		{
+			"name": "0.10mm High Quality @DMAG Nova 0.2 nozzle",
+			"sub_path": "process/0.10mm High Quality @BBL A1 0.2 nozzle.json"
+		},
+		{
+			"name": "0.10mm High Quality @DMAG Nova Mini 0.2 nozzle",
+			"sub_path": "process/0.10mm High Quality @BBL A1M 0.2 nozzle.json"
+		},
+		{
+			"name": "0.10mm High Quality @DMAG Nova 250 Series 0.2 nozzle",
+			"sub_path": "process/0.10mm High Quality @BBL X1C 0.2 nozzle.json"
+		},
+		{
+			"name": "0.10mm Standard @DMAG Nova 0.2 nozzle",
+			"sub_path": "process/0.10mm Standard @BBL A1 0.2 nozzle.json"
+		},
+		{
+			"name": "0.10mm Standard @DMAG Nova Mini 0.2 nozzle",
+			"sub_path": "process/0.10mm Standard @BBL A1M 0.2 nozzle.json"
+		},
+		{
+			"name": "0.10mm Standard @DMAG Nova 250 Series 0.2 nozzle",
+			"sub_path": "process/0.10mm Standard @BBL X1C 0.2 nozzle.json"
+		},
+		{
+			"name": "fdm_process_single_0.12_nozzle_0.2",
+			"sub_path": "process/fdm_process_single_0.12_nozzle_0.2.json"
+		},
+		{
+			"name": "0.12mm Draft @DMAG Nova 0.2 nozzle",
+			"sub_path": "process/0.12mm Draft @BBL A1 0.2 nozzle.json"
+		},
+		{
+			"name": "0.12mm Draft @DMAG Nova Mini 0.2 nozzle",
+			"sub_path": "process/0.12mm Draft @BBL A1M 0.2 nozzle.json"
+		},
+		{
+			"name": "fdm_process_single_0.12",
+			"sub_path": "process/fdm_process_single_0.12.json"
+		},
+		{
+			"name": "0.12mm Fine @DMAG Nova 0.4 nozzle",
+			"sub_path": "process/0.12mm Fine @BBL A1.json"
+		},
+		{
+			"name": "0.12mm Fine @DMAG Nova Mini 0.4 nozzle",
+			"sub_path": "process/0.12mm Fine @BBL A1M.json"
+		},
+		{
+			"name": "0.12mm Fine @DMAG Nova 250 Series 0.4 nozzle",
+			"sub_path": "process/0.12mm Fine @BBL X1C.json"
+		},
+		{
+			"name": "0.12mm High Quality @DMAG Nova 0.4 nozzle",
+			"sub_path": "process/0.12mm High Quality @BBL A1.json"
+		},
+		{
+			"name": "0.12mm High Quality @DMAG Nova Mini 0.4 nozzle",
+			"sub_path": "process/0.12mm High Quality @BBL A1M.json"
+		},
+		{
+			"name": "0.12mm High Quality @DMAG Nova 250 Series 0.4 nozzle",
+			"sub_path": "process/0.12mm High Quality @BBL X1C.json"
+		},
+		{
+			"name": "0.12mm Standard @DMAG Nova 250 Series 0.2 nozzle",
+			"sub_path": "process/0.12mm Standard @BBL X1C 0.2 nozzle.json"
+		},
+		{
+			"name": "fdm_process_single_0.14_nozzle_0.2",
+			"sub_path": "process/fdm_process_single_0.14_nozzle_0.2.json"
+		},
+		{
+			"name": "0.14mm Extra Draft @DMAG Nova 0.2 nozzle",
+			"sub_path": "process/0.14mm Extra Draft @BBL A1 0.2 nozzle.json"
+		},
+		{
+			"name": "0.14mm Extra Draft @DMAG Nova Mini 0.2 nozzle",
+			"sub_path": "process/0.14mm Extra Draft @BBL A1M 0.2 nozzle.json"
+		},
+		{
+			"name": "0.14mm Standard @DMAG Nova 250 Series 0.2 nozzle",
+			"sub_path": "process/0.14mm Standard @BBL X1C 0.2 nozzle.json"
+		},
+		{
+			"name": "fdm_process_single_0.16",
+			"sub_path": "process/fdm_process_single_0.16.json"
+		},
+		{
+			"name": "0.16mm High Quality @DMAG Nova 0.4 nozzle",
+			"sub_path": "process/0.16mm High Quality @BBL A1.json"
+		},
+		{
+			"name": "0.16mm High Quality @DMAG Nova Mini 0.4 nozzle",
+			"sub_path": "process/0.16mm High Quality @BBL A1M.json"
+		},
+		{
+			"name": "0.16mm High Quality @DMAG Nova 250 Series 0.4 nozzle",
+			"sub_path": "process/0.16mm High Quality @BBL X1C.json"
+		},
+		{
+			"name": "0.16mm Optimal @DMAG Nova 0.4 nozzle",
+			"sub_path": "process/0.16mm Optimal @BBL A1.json"
+		},
+		{
+			"name": "0.16mm Optimal @DMAG Nova Mini 0.4 nozzle",
+			"sub_path": "process/0.16mm Optimal @BBL A1M.json"
+		},
+		{
+			"name": "0.16mm Optimal @DMAG Nova 250 Series 0.4 nozzle",
+			"sub_path": "process/0.16mm Optimal @BBL X1C.json"
+		},
+		{
+			"name": "fdm_process_single_0.18_nozzle_0.6",
+			"sub_path": "process/fdm_process_single_0.18_nozzle_0.6.json"
+		},
+		{
+			"name": "0.18mm Fine @DMAG Nova 0.6 nozzle",
+			"sub_path": "process/0.18mm Fine @BBL A1 0.6 nozzle.json"
+		},
+		{
+			"name": "0.18mm Fine @DMAG Nova Mini 0.6 nozzle",
+			"sub_path": "process/0.18mm Fine @BBL A1M 0.6 nozzle.json"
+		},
+		{
+			"name": "0.18mm Standard @DMAG Nova 250 Series 0.6 nozzle",
+			"sub_path": "process/0.18mm Standard @BBL X1C 0.6 nozzle.json"
+		},
+		{
+			"name": "fdm_process_single_0.20",
+			"sub_path": "process/fdm_process_single_0.20.json"
+		},
+		{
+			"name": "0.20mm Standard @DMAG Nova 0.4 nozzle",
+			"sub_path": "process/0.20mm Standard @BBL A1.json"
+		},
+		{
+			"name": "0.20mm Standard @DMAG Nova Mini 0.4 nozzle",
+			"sub_path": "process/0.20mm Standard @BBL A1M.json"
+		},
+		{
+			"name": "0.20mm Standard @DMAG Nova 250 Series 0.4 nozzle",
+			"sub_path": "process/0.20mm Standard @BBL X1C.json"
+		},
+		{
+			"name": "0.20mm Strength @DMAG Nova 0.4 nozzle",
+			"sub_path": "process/0.20mm Strength @BBL A1.json"
+		},
+		{
+			"name": "0.20mm Strength @DMAG Nova Mini 0.4 nozzle",
+			"sub_path": "process/0.20mm Strength @BBL A1M.json"
+		},
+		{
+			"name": "0.20mm Strength @DMAG Nova 250 Series 0.4 nozzle",
+			"sub_path": "process/0.20mm Strength @BBL X1C.json"
+		},
+		{
+			"name": "fdm_process_single_0.24",
+			"sub_path": "process/fdm_process_single_0.24.json"
+		},
+		{
+			"name": "0.24mm Draft @DMAG Nova 0.4 nozzle",
+			"sub_path": "process/0.24mm Draft @BBL A1.json"
+		},
+		{
+			"name": "0.24mm Draft @DMAG Nova Mini 0.4 nozzle",
+			"sub_path": "process/0.24mm Draft @BBL A1M.json"
+		},
+		{
+			"name": "0.24mm Draft @DMAG Nova 250 Series 0.4 nozzle",
+			"sub_path": "process/0.24mm Draft @BBL X1C.json"
+		},
+		{
+			"name": "fdm_process_single_0.24_nozzle_0.8",
+			"sub_path": "process/fdm_process_single_0.24_nozzle_0.8.json"
+		},
+		{
+			"name": "0.24mm Fine @DMAG Nova 0.8 nozzle",
+			"sub_path": "process/0.24mm Fine @BBL A1 0.8 nozzle.json"
+		},
+		{
+			"name": "0.24mm Fine @DMAG Nova Mini 0.8 nozzle",
+			"sub_path": "process/0.24mm Fine @BBL A1M 0.8 nozzle.json"
+		},
+		{
+			"name": "fdm_process_single_0.24_nozzle_0.6",
+			"sub_path": "process/fdm_process_single_0.24_nozzle_0.6.json"
+		},
+		{
+			"name": "0.24mm Optimal @DMAG Nova 0.6 nozzle",
+			"sub_path": "process/0.24mm Optimal @BBL A1 0.6 nozzle.json"
+		},
+		{
+			"name": "0.24mm Optimal @DMAG Nova Mini 0.6 nozzle",
+			"sub_path": "process/0.24mm Optimal @BBL A1M 0.6 nozzle.json"
+		},
+		{
+			"name": "0.24mm Standard @DMAG Nova 250 Series 0.6 nozzle",
+			"sub_path": "process/0.24mm Standard @BBL X1C 0.6 nozzle.json"
+		},
+		{
+			"name": "0.24mm Standard @DMAG Nova 250 Series 0.8 nozzle",
+			"sub_path": "process/0.24mm Standard @BBL X1C 0.8 nozzle.json"
+		},
+		{
+			"name": "fdm_process_single_0.28",
+			"sub_path": "process/fdm_process_single_0.28.json"
+		},
+		{
+			"name": "0.28mm Extra Draft @DMAG Nova 0.4 nozzle",
+			"sub_path": "process/0.28mm Extra Draft @BBL A1.json"
+		},
+		{
+			"name": "0.28mm Extra Draft @DMAG Nova Mini 0.4 nozzle",
+			"sub_path": "process/0.28mm Extra Draft @BBL A1M.json"
+		},
+		{
+			"name": "0.28mm Extra Draft @DMAG Nova 250 Series 0.4 nozzle",
+			"sub_path": "process/0.28mm Extra Draft @BBL X1C.json"
+		},
+		{
+			"name": "fdm_process_single_0.30_nozzle_0.6",
+			"sub_path": "process/fdm_process_single_0.30_nozzle_0.6.json"
+		},
+		{
+			"name": "0.30mm Standard @DMAG Nova 0.6 nozzle",
+			"sub_path": "process/0.30mm Standard @BBL A1 0.6 nozzle.json"
+		},
+		{
+			"name": "0.30mm Standard @DMAG Nova Mini 0.6 nozzle",
+			"sub_path": "process/0.30mm Standard @BBL A1M 0.6 nozzle.json"
+		},
+		{
+			"name": "0.30mm Standard @DMAG Nova 250 Series 0.6 nozzle",
+			"sub_path": "process/0.30mm Standard @BBL X1C 0.6 nozzle.json"
+		},
+		{
+			"name": "0.30mm Strength @DMAG Nova 0.6 nozzle",
+			"sub_path": "process/0.30mm Strength @BBL A1 0.6 nozzle.json"
+		},
+		{
+			"name": "0.30mm Strength @DMAG Nova Mini 0.6 nozzle",
+			"sub_path": "process/0.30mm Strength @BBL A1M 0.6 nozzle.json"
+		},
+		{
+			"name": "0.30mm Strength @DMAG Nova 250 Series 0.6 nozzle",
+			"sub_path": "process/0.30mm Strength @BBL X1C 0.6 nozzle.json"
+		},
+		{
+			"name": "fdm_process_single_0.32_nozzle_0.8",
+			"sub_path": "process/fdm_process_single_0.32_nozzle_0.8.json"
+		},
+		{
+			"name": "0.32mm Optimal @DMAG Nova 0.8 nozzle",
+			"sub_path": "process/0.32mm Optimal @BBL A1 0.8 nozzle.json"
+		},
+		{
+			"name": "0.32mm Optimal @DMAG Nova Mini 0.8 nozzle",
+			"sub_path": "process/0.32mm Optimal @BBL A1M 0.8 nozzle.json"
+		},
+		{
+			"name": "0.32mm Standard @DMAG Nova 250 Series 0.8 nozzle",
+			"sub_path": "process/0.32mm Standard @BBL X1C 0.8 nozzle.json"
+		},
+		{
+			"name": "fdm_process_single_0.36_nozzle_0.6",
+			"sub_path": "process/fdm_process_single_0.36_nozzle_0.6.json"
+		},
+		{
+			"name": "0.36mm Draft @DMAG Nova 0.6 nozzle",
+			"sub_path": "process/0.36mm Draft @BBL A1 0.6 nozzle.json"
+		},
+		{
+			"name": "0.36mm Draft @DMAG Nova Mini 0.6 nozzle",
+			"sub_path": "process/0.36mm Draft @BBL A1M 0.6 nozzle.json"
+		},
+		{
+			"name": "0.36mm Standard @DMAG Nova 250 Series 0.6 nozzle",
+			"sub_path": "process/0.36mm Standard @BBL X1C 0.6 nozzle.json"
+		},
+		{
+			"name": "fdm_process_single_0.40_nozzle_0.8",
+			"sub_path": "process/fdm_process_single_0.40_nozzle_0.8.json"
+		},
+		{
+			"name": "0.40mm Standard @DMAG Nova 0.8 nozzle",
+			"sub_path": "process/0.40mm Standard @BBL A1 0.8 nozzle.json"
+		},
+		{
+			"name": "0.40mm Standard @DMAG Nova Mini 0.8 nozzle",
+			"sub_path": "process/0.40mm Standard @BBL A1M 0.8 nozzle.json"
+		},
+		{
+			"name": "0.40mm Standard @DMAG Nova 250 Series 0.8 nozzle",
+			"sub_path": "process/0.40mm Standard @BBL X1C 0.8 nozzle.json"
+		},
+		{
+			"name": "fdm_process_single_0.42_nozzle_0.6",
+			"sub_path": "process/fdm_process_single_0.42_nozzle_0.6.json"
+		},
+		{
+			"name": "0.42mm Extra Draft @DMAG Nova 0.6 nozzle",
+			"sub_path": "process/0.42mm Extra Draft @BBL A1 0.6 nozzle.json"
+		},
+		{
+			"name": "0.42mm Extra Draft @DMAG Nova Mini 0.6 nozzle",
+			"sub_path": "process/0.42mm Extra Draft @BBL A1M 0.6 nozzle.json"
+		},
+		{
+			"name": "0.42mm Standard @DMAG Nova 250 Series 0.6 nozzle",
+			"sub_path": "process/0.42mm Standard @BBL X1C 0.6 nozzle.json"
+		},
+		{
+			"name": "fdm_process_single_0.48_nozzle_0.8",
+			"sub_path": "process/fdm_process_single_0.48_nozzle_0.8.json"
+		},
+		{
+			"name": "0.48mm Draft @DMAG Nova 0.8 nozzle",
+			"sub_path": "process/0.48mm Draft @BBL A1 0.8 nozzle.json"
+		},
+		{
+			"name": "0.48mm Draft @DMAG Nova Mini 0.8 nozzle",
+			"sub_path": "process/0.48mm Draft @BBL A1M 0.8 nozzle.json"
+		},
+		{
+			"name": "0.48mm Standard @DMAG Nova 250 Series 0.8 nozzle",
+			"sub_path": "process/0.48mm Standard @BBL X1C 0.8 nozzle.json"
+		},
+		{
+			"name": "fdm_process_single_0.56_nozzle_0.8",
+			"sub_path": "process/fdm_process_single_0.56_nozzle_0.8.json"
+		},
+		{
+			"name": "0.56mm Extra Draft @DMAG Nova 0.8 nozzle",
+			"sub_path": "process/0.56mm Extra Draft @BBL A1 0.8 nozzle.json"
+		},
+		{
+			"name": "0.56mm Extra Draft @DMAG Nova Mini 0.8 nozzle",
+			"sub_path": "process/0.56mm Extra Draft @BBL A1M 0.8 nozzle.json"
+		},
+		{
+			"name": "0.56mm Standard @DMAG Nova 250 Series 0.8 nozzle",
+			"sub_path": "process/0.56mm Standard @BBL X1C 0.8 nozzle.json"
+		}
+	],
+	"filament_list": [
+		{
+			"name": "fdm_filament_common",
+			"sub_path": "filament/fdm_filament_common.json"
+		},
+		{
+			"name": "fdm_filament_abs",
+			"sub_path": "filament/fdm_filament_abs.json"
+		},
+		{
+			"name": "Bambu ABS @base",
+			"sub_path": "filament/Bambu ABS @base.json"
+		},
+		{
+			"name": "Bambu ABS @DMAG Nova 0.2 nozzle",
+			"sub_path": "filament/Bambu ABS @BBL A1 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu ABS @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu ABS @BBL A1.json"
+		},
+		{
+			"name": "Bambu ABS @DMAG Nova 250 Series 0.2 nozzle",
+			"sub_path": "filament/Bambu ABS @BBL X1C 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu ABS @DMAG Nova 250 Series 0.8 nozzle",
+			"sub_path": "filament/Bambu ABS @BBL X1C 0.8 nozzle.json"
+		},
+		{
+			"name": "Bambu ABS @DMAG Nova 250 Series 0.4+0.6 nozzle",
+			"sub_path": "filament/Bambu ABS @BBL X1C.json"
+		},
+		{
+			"name": "Bambu ABS-GF @base",
+			"sub_path": "filament/Bambu ABS-GF @base.json"
+		},
+		{
+			"name": "Bambu ABS-GF @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu ABS-GF @BBL A1.json"
+		},
+		{
+			"name": "Bambu ABS-GF @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu ABS-GF @BBL X1C.json"
+		},
+		{
+			"name": "fdm_filament_asa",
+			"sub_path": "filament/fdm_filament_asa.json"
+		},
+		{
+			"name": "Bambu ASA @base",
+			"sub_path": "filament/Bambu ASA @base.json"
+		},
+		{
+			"name": "Bambu ASA @DMAG Nova 0.2 nozzle",
+			"sub_path": "filament/Bambu ASA @BBL A1 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu ASA @DMAG Nova 0.4 nozzle",
+			"sub_path": "filament/Bambu ASA @BBL A1 0.4 nozzle.json"
+		},
+		{
+			"name": "Bambu ASA @DMAG Nova 0.6 nozzle",
+			"sub_path": "filament/Bambu ASA @BBL A1 0.6 nozzle.json"
+		},
+		{
+			"name": "Bambu ASA @DMAG Nova 250 Series 0.2 nozzle",
+			"sub_path": "filament/Bambu ASA @BBL X1C 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu ASA @DMAG Nova 250 Series 0.4 nozzle",
+			"sub_path": "filament/Bambu ASA @BBL X1C 0.4 nozzle.json"
+		},
+		{
+			"name": "Bambu ASA @DMAG Nova 250 Series 0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu ASA @BBL X1C.json"
+		},
+		{
+			"name": "Bambu ASA-Aero @base",
+			"sub_path": "filament/Bambu ASA-Aero @base.json"
+		},
+		{
+			"name": "Bambu ASA-Aero @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu ASA-Aero @BBL A1.json"
+		},
+		{
+			"name": "Bambu ASA-Aero @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu ASA-Aero @BBL X1C.json"
+		},
+		{
+			"name": "Bambu ASA-CF @base",
+			"sub_path": "filament/Bambu ASA-CF @base.json"
+		},
+		{
+			"name": "Bambu ASA-CF @DMAG Nova 0.6 nozzle",
+			"sub_path": "filament/Bambu ASA-CF @BBL A1 0.6 nozzle.json"
+		},
+		{
+			"name": "Bambu ASA-CF @DMAG Nova 0.4 nozzle",
+			"sub_path": "filament/Bambu ASA-CF @BBL A1.json"
+		},
+		{
+			"name": "Bambu ASA-CF @DMAG Nova 250 Series 0.6 nozzle",
+			"sub_path": "filament/Bambu ASA-CF @BBL X1C 0.6 nozzle.json"
+		},
+		{
+			"name": "Bambu ASA-CF @DMAG Nova 250 Series 0.4 nozzle",
+			"sub_path": "filament/Bambu ASA-CF @BBL X1C.json"
+		},
+		{
+			"name": "fdm_filament_pa",
+			"sub_path": "filament/fdm_filament_pa.json"
+		},
+		{
+			"name": "Bambu PA-CF @base",
+			"sub_path": "filament/Bambu PA-CF @base.json"
+		},
+		{
+			"name": "Bambu PA-CF @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PA-CF @BBL A1.json"
+		},
+		{
+			"name": "Bambu PA-CF @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PA-CF @BBL X1C.json"
+		},
+		{
+			"name": "Bambu PA6-CF @base",
+			"sub_path": "filament/Bambu PA6-CF @base.json"
+		},
+		{
+			"name": "Bambu PA6-CF @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PA6-CF @BBL A1.json"
+		},
+		{
+			"name": "Bambu PA6-CF @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PA6-CF @BBL X1C.json"
+		},
+		{
+			"name": "Bambu PA6-GF @base",
+			"sub_path": "filament/Bambu PA6-GF @base.json"
+		},
+		{
+			"name": "Bambu PA6-GF @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PA6-GF @BBL A1.json"
+		},
+		{
+			"name": "Bambu PA6-GF @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PA6-GF @BBL X1C.json"
+		},
+		{
+			"name": "Bambu PAHT-CF @base",
+			"sub_path": "filament/Bambu PAHT-CF @base.json"
+		},
+		{
+			"name": "Bambu PAHT-CF @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PAHT-CF @BBL A1.json"
+		},
+		{
+			"name": "Bambu PAHT-CF @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PAHT-CF @BBL X1C.json"
+		},
+		{
+			"name": "fdm_filament_pc",
+			"sub_path": "filament/fdm_filament_pc.json"
+		},
+		{
+			"name": "Bambu PC @base",
+			"sub_path": "filament/Bambu PC @base.json"
+		},
+		{
+			"name": "Bambu PC @DMAG Nova 0.2 nozzle",
+			"sub_path": "filament/Bambu PC @BBL A1 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PC @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PC @BBL A1.json"
+		},
+		{
+			"name": "Bambu PC @DMAG Nova 250 Storm 0.2 nozzle",
+			"sub_path": "filament/Bambu PC @BBL X1C 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PC @DMAG Nova 250 0.2 nozzle",
+			"sub_path": "filament/Bambu PC @BBL P1S 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PC @DMAG Nova 250 Storm 0.6 nozzle",
+			"sub_path": "filament/Bambu PC @BBL X1C 0.6 nozzle.json"
+		},
+		{
+			"name": "Bambu PC @DMAG Nova 250 0.6 nozzle",
+			"sub_path": "filament/Bambu PC @BBL P1S 0.6 nozzle.json"
+		},
+		{
+			"name": "Bambu PC @DMAG Nova 250 Storm 0.8 nozzle",
+			"sub_path": "filament/Bambu PC @BBL X1C 0.8 nozzle.json"
+		},
+		{
+			"name": "Bambu PC @DMAG Nova 250 0.8 nozzle",
+			"sub_path": "filament/Bambu PC @BBL P1S 0.8 nozzle.json"
+		},
+		{
+			"name": "Bambu PC @DMAG Nova 250 Storm 0.4 nozzle",
+			"sub_path": "filament/Bambu PC @BBL X1C.json"
+		},
+		{
+			"name": "Bambu PC @DMAG Nova 250 0.4 nozzle",
+			"sub_path": "filament/Bambu PC @BBL P1S.json"
+		},
+		{
+			"name": "Bambu PC FR @base",
+			"sub_path": "filament/Bambu PC FR @base.json"
+		},
+		{
+			"name": "Bambu PC FR @DMAG Nova 0.2 nozzle",
+			"sub_path": "filament/Bambu PC FR @BBL A1 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PC FR @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PC FR @BBL A1.json"
+		},
+		{
+			"name": "Bambu PC FR @DMAG Nova 250 0.2 nozzle",
+			"sub_path": "filament/Bambu PC FR @BBL P1S 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PC FR @DMAG Nova 250 0.6 nozzle",
+			"sub_path": "filament/Bambu PC FR @BBL P1S 0.6 nozzle.json"
+		},
+		{
+			"name": "Bambu PC FR @DMAG Nova 250 0.8 nozzle",
+			"sub_path": "filament/Bambu PC FR @BBL P1S 0.8 nozzle.json"
+		},
+		{
+			"name": "Bambu PC FR @DMAG Nova 250 0.4 nozzle",
+			"sub_path": "filament/Bambu PC FR @BBL P1S.json"
+		},
+		{
+			"name": "Bambu PC FR @DMAG Nova 250 Storm 0.2 nozzle",
+			"sub_path": "filament/Bambu PC FR @BBL X1C 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PC FR @DMAG Nova 250 Storm 0.6 nozzle",
+			"sub_path": "filament/Bambu PC FR @BBL X1C 0.6 nozzle.json"
+		},
+		{
+			"name": "Bambu PC FR @DMAG Nova 250 Storm 0.8 nozzle",
+			"sub_path": "filament/Bambu PC FR @BBL X1C 0.8 nozzle.json"
+		},
+		{
+			"name": "Bambu PC FR @DMAG Nova 250 Storm 0.4 nozzle",
+			"sub_path": "filament/Bambu PC FR @BBL X1C.json"
+		},
+		{
+			"name": "fdm_filament_pet",
+			"sub_path": "filament/fdm_filament_pet.json"
+		},
+		{
+			"name": "Bambu PET-CF @base",
+			"sub_path": "filament/Bambu PET-CF @base.json"
+		},
+		{
+			"name": "Bambu PET-CF @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PET-CF @BBL A1.json"
+		},
+		{
+			"name": "Bambu PET-CF @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PET-CF @BBL X1C.json"
+		},
+		{
+			"name": "Bambu PETG Basic @base",
+			"sub_path": "filament/Bambu PETG Basic @base.json"
+		},
+		{
+			"name": "Bambu PETG Basic @DMAG Nova 0.2 nozzle",
+			"sub_path": "filament/Bambu PETG Basic @BBL A1 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PETG Basic @DMAG Nova 0.8 nozzle",
+			"sub_path": "filament/Bambu PETG Basic @BBL A1 0.8 nozzle.json"
+		},
+		{
+			"name": "Bambu PETG Basic @DMAG Nova 0.4 nozzle",
+			"sub_path": "filament/Bambu PETG Basic @BBL A1.json"
+		},
+		{
+			"name": "Bambu PETG Basic @DMAG Nova Mini 0.2 nozzle",
+			"sub_path": "filament/Bambu PETG Basic @BBL A1M 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PETG Basic @DMAG Nova Mini 0.4 nozzle",
+			"sub_path": "filament/Bambu PETG Basic @BBL A1M 0.4 nozzle.json"
+		},
+		{
+			"name": "Bambu PETG Basic @DMAG Nova Mini 0.8 nozzle",
+			"sub_path": "filament/Bambu PETG Basic @BBL A1M 0.8 nozzle.json"
+		},
+		{
+			"name": "Bambu PETG Basic @DMAG Nova 250 Series 0.2 nozzle",
+			"sub_path": "filament/Bambu PETG Basic @BBL X1C 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PETG Basic @DMAG Nova 250 Series 0.8 nozzle",
+			"sub_path": "filament/Bambu PETG Basic @BBL X1C 0.8 nozzle.json"
+		},
+		{
+			"name": "Bambu PETG Basic @DMAG Nova 250 Series 0.4 nozzle",
+			"sub_path": "filament/Bambu PETG Basic @BBL X1C.json"
+		},
+		{
+			"name": "Bambu PETG HF @base",
+			"sub_path": "filament/Bambu PETG HF @base.json"
+		},
+		{
+			"name": "Bambu PETG HF @DMAG Nova 0.2 nozzle",
+			"sub_path": "filament/Bambu PETG HF @BBL A1 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PETG HF @DMAG Nova 0.8 nozzle",
+			"sub_path": "filament/Bambu PETG HF @BBL A1 0.8 nozzle.json"
+		},
+		{
+			"name": "Bambu PETG HF @DMAG Nova 0.4 nozzle",
+			"sub_path": "filament/Bambu PETG HF @BBL A1.json"
+		},
+		{
+			"name": "Bambu PETG HF @DMAG Nova Mini 0.2 nozzle",
+			"sub_path": "filament/Bambu PETG HF @BBL A1M 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PETG HF @DMAG Nova Mini 0.8 nozzle",
+			"sub_path": "filament/Bambu PETG HF @BBL A1M 0.8 nozzle.json"
+		},
+		{
+			"name": "Bambu PETG HF @DMAG Nova Mini 0.4 nozzle",
+			"sub_path": "filament/Bambu PETG HF @BBL A1M.json"
+		},
+		{
+			"name": "Bambu PETG HF @DMAG Nova 250 Series 0.2 nozzle",
+			"sub_path": "filament/Bambu PETG HF @BBL X1C 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PETG HF @DMAG Nova 250 Series 0.8 nozzle",
+			"sub_path": "filament/Bambu PETG HF @BBL X1C 0.8 nozzle.json"
+		},
+		{
+			"name": "Bambu PETG HF @DMAG Nova 250 Series 0.4 nozzle",
+			"sub_path": "filament/Bambu PETG HF @BBL X1C.json"
+		},
+		{
+			"name": "Bambu PETG Translucent @base",
+			"sub_path": "filament/Bambu PETG Translucent @base.json"
+		},
+		{
+			"name": "Bambu PETG Translucent @DMAG Nova 0.2 nozzle",
+			"sub_path": "filament/Bambu PETG Translucent @BBL A1 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PETG Translucent @DMAG Nova 0.8 nozzle",
+			"sub_path": "filament/Bambu PETG Translucent @BBL A1 0.8 nozzle.json"
+		},
+		{
+			"name": "Bambu PETG Translucent @DMAG Nova 0.4 nozzle",
+			"sub_path": "filament/Bambu PETG Translucent @BBL A1.json"
+		},
+		{
+			"name": "Bambu PETG Translucent @DMAG Nova Mini 0.2 nozzle",
+			"sub_path": "filament/Bambu PETG Translucent @BBL A1M 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PETG Translucent @DMAG Nova Mini 0.8 nozzle",
+			"sub_path": "filament/Bambu PETG Translucent @BBL A1M 0.8 nozzle.json"
+		},
+		{
+			"name": "Bambu PETG Translucent @DMAG Nova Mini 0.4 nozzle",
+			"sub_path": "filament/Bambu PETG Translucent @BBL A1M.json"
+		},
+		{
+			"name": "Bambu PETG Translucent @DMAG Nova 250 Series 0.2 nozzle",
+			"sub_path": "filament/Bambu PETG Translucent @BBL X1C 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PETG Translucent @DMAG Nova 250 Series 0.8 nozzle",
+			"sub_path": "filament/Bambu PETG Translucent @BBL X1C 0.8 nozzle.json"
+		},
+		{
+			"name": "Bambu PETG Translucent @DMAG Nova 250 Series 0.4 nozzle",
+			"sub_path": "filament/Bambu PETG Translucent @BBL X1C.json"
+		},
+		{
+			"name": "Bambu PETG-CF @base",
+			"sub_path": "filament/Bambu PETG-CF @base.json"
+		},
+		{
+			"name": "Bambu PETG-CF @DMAG Nova 0.4 nozzle",
+			"sub_path": "filament/Bambu PETG-CF @BBL A1 0.4 nozzle.json"
+		},
+		{
+			"name": "Bambu PETG-CF @DMAG Nova 0.8 nozzle",
+			"sub_path": "filament/Bambu PETG-CF @BBL A1 0.8 nozzle.json"
+		},
+		{
+			"name": "Bambu PETG-CF @DMAG Nova Mini 0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PETG-CF @BBL A1M.json"
+		},
+		{
+			"name": "Bambu PETG-CF @DMAG Nova Mini 0.4 nozzle",
+			"sub_path": "filament/Bambu PETG-CF @BBL A1M 0.4 nozzle.json"
+		},
+		{
+			"name": "Bambu PETG-CF @DMAG Nova 250 Series 0.4 nozzle",
+			"sub_path": "filament/Bambu PETG-CF @BBL X1C 0.4 nozzle.json"
+		},
+		{
+			"name": "Bambu PETG-CF @DMAG Nova 250 Series 0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PETG-CF @BBL X1C.json"
+		},
+		{
+			"name": "fdm_filament_pla",
+			"sub_path": "filament/fdm_filament_pla.json"
+		},
+		{
+			"name": "Bambu PLA Aero @base",
+			"sub_path": "filament/Bambu PLA Aero @base.json"
+		},
+		{
+			"name": "Bambu PLA Aero @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Aero @BBL A1.json"
+		},
+		{
+			"name": "Bambu PLA Aero @DMAG Nova Mini 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Aero @BBL A1M.json"
+		},
+		{
+			"name": "Bambu PLA Aero @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Aero @BBL X1C.json"
+		},
+		{
+			"name": "Bambu PLA Basic @base",
+			"sub_path": "filament/Bambu PLA Basic @base.json"
+		},
+		{
+			"name": "Bambu PLA Basic @DMAG Nova 0.2 nozzle",
+			"sub_path": "filament/Bambu PLA Basic @BBL A1 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA Basic @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Basic @BBL A1.json"
+		},
+		{
+			"name": "Bambu PLA Basic @DMAG Nova Mini 0.2 nozzle",
+			"sub_path": "filament/Bambu PLA Basic @BBL A1M 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA Basic @DMAG Nova Mini 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Basic @BBL A1M.json"
+		},
+		{
+			"name": "Bambu PLA Basic @DMAG Nova 250 Series 0.2 nozzle",
+			"sub_path": "filament/Bambu PLA Basic @BBL X1C 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA Basic @DMAG Nova 250 Series 0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Basic @BBL X1C 0.8 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA Basic @DMAG Nova 250 Series 0.4+0.6 nozzle",
+			"sub_path": "filament/Bambu PLA Basic @BBL X1C.json"
+		},
+		{
+			"name": "Bambu PLA Dynamic @base",
+			"sub_path": "filament/Bambu PLA Dynamic @base.json"
+		},
+		{
+			"name": "Bambu PLA Dynamic @DMAG Nova 0.2 nozzle",
+			"sub_path": "filament/Bambu PLA Dynamic @BBL A1 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA Dynamic @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Dynamic @BBL A1.json"
+		},
+		{
+			"name": "Bambu PLA Dynamic @DMAG Nova Mini 0.2 nozzle",
+			"sub_path": "filament/Bambu PLA Dynamic @BBL A1M 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA Dynamic @DMAG Nova Mini 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Dynamic @BBL A1M.json"
+		},
+		{
+			"name": "Bambu PLA Dynamic @DMAG Nova 250 Series 0.2 nozzle",
+			"sub_path": "filament/Bambu PLA Dynamic @BBL X1C 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA Dynamic @DMAG Nova 250 Series 0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Dynamic @BBL X1C 0.8 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA Dynamic @DMAG Nova 250 Series 0.4+0.6 nozzle",
+			"sub_path": "filament/Bambu PLA Dynamic @BBL X1C.json"
+		},
+		{
+			"name": "Bambu PLA Galaxy @base",
+			"sub_path": "filament/Bambu PLA Galaxy @base.json"
+		},
+		{
+			"name": "Bambu PLA Galaxy @DMAG Nova 0.2 nozzle",
+			"sub_path": "filament/Bambu PLA Galaxy @BBL A1 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA Galaxy @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Galaxy @BBL A1.json"
+		},
+		{
+			"name": "Bambu PLA Galaxy @DMAG Nova Mini 0.2 nozzle",
+			"sub_path": "filament/Bambu PLA Galaxy @BBL A1M 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA Galaxy @DMAG Nova Mini 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Galaxy @BBL A1M.json"
+		},
+		{
+			"name": "Bambu PLA Galaxy @DMAG Nova 250 Series 0.2 nozzle",
+			"sub_path": "filament/Bambu PLA Galaxy @BBL X1C 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA Galaxy @DMAG Nova 250 Series 0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Galaxy @BBL X1C 0.8 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA Galaxy @DMAG Nova 250 Series 0.4+0.6 nozzle",
+			"sub_path": "filament/Bambu PLA Galaxy @BBL X1C.json"
+		},
+		{
+			"name": "Bambu PLA Glow @base",
+			"sub_path": "filament/Bambu PLA Glow @base.json"
+		},
+		{
+			"name": "Bambu PLA Glow @DMAG Nova 0.2 nozzle",
+			"sub_path": "filament/Bambu PLA Glow @BBL A1 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA Glow @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Glow @BBL A1.json"
+		},
+		{
+			"name": "Bambu PLA Glow @DMAG Nova Mini 0.2 nozzle",
+			"sub_path": "filament/Bambu PLA Glow @BBL A1M 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA Glow @DMAG Nova Mini 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Glow @BBL A1M.json"
+		},
+		{
+			"name": "Bambu PLA Glow @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Glow @BBL X1C.json"
+		},
+		{
+			"name": "Bambu PLA Glow @DMAG Nova 250 Series 0.2 nozzle",
+			"sub_path": "filament/Bambu PLA Glow @BBL X1C 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA Lite @base",
+			"sub_path": "filament/Bambu PLA Lite @base.json"
+		},
+		{
+			"name": "Bambu PLA Lite @DMAG Nova 0.2 nozzle",
+			"sub_path": "filament/Bambu PLA Lite @BBL A1 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA Lite @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Lite @BBL A1.json"
+		},
+		{
+			"name": "Bambu PLA Lite @DMAG Nova Mini 0.2 nozzle",
+			"sub_path": "filament/Bambu PLA Lite @BBL A1M 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA Lite @DMAG Nova Mini 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Lite @BBL A1M.json"
+		},
+		{
+			"name": "Bambu PLA Lite @DMAG Nova 250 Series 0.2 nozzle",
+			"sub_path": "filament/Bambu PLA Lite @BBL X1C 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA Lite @DMAG Nova 250 Series 0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Lite @BBL X1C 0.8 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA Lite @DMAG Nova 250 Series 0.4+0.6 nozzle",
+			"sub_path": "filament/Bambu PLA Lite @BBL X1C.json"
+		},
+		{
+			"name": "Bambu PLA Marble @base",
+			"sub_path": "filament/Bambu PLA Marble @base.json"
+		},
+		{
+			"name": "Bambu PLA Marble @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Marble @BBL A1.json"
+		},
+		{
+			"name": "Bambu PLA Marble @DMAG Nova Mini 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Marble @BBL A1M.json"
+		},
+		{
+			"name": "Bambu PLA Marble @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Marble @BBL X1C.json"
+		},
+		{
+			"name": "Bambu PLA Matte @base",
+			"sub_path": "filament/Bambu PLA Matte @base.json"
+		},
+		{
+			"name": "Bambu PLA Matte @DMAG Nova 0.2 nozzle",
+			"sub_path": "filament/Bambu PLA Matte @BBL A1 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA Matte @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Matte @BBL A1.json"
+		},
+		{
+			"name": "Bambu PLA Matte @DMAG Nova Mini 0.2 nozzle",
+			"sub_path": "filament/Bambu PLA Matte @BBL A1M 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA Matte @DMAG Nova Mini 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Matte @BBL A1M.json"
+		},
+		{
+			"name": "Bambu PLA Matte @DMAG Nova 250 Series 0.2 nozzle",
+			"sub_path": "filament/Bambu PLA Matte @BBL X1C 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA Matte @DMAG Nova 250 Series 0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Matte @BBL X1C 0.8 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA Matte @DMAG Nova 250 Series 0.4+0.6 nozzle",
+			"sub_path": "filament/Bambu PLA Matte @BBL X1C.json"
+		},
+		{
+			"name": "Bambu PLA Metal @base",
+			"sub_path": "filament/Bambu PLA Metal @base.json"
+		},
+		{
+			"name": "Bambu PLA Metal @DMAG Nova 0.2 nozzle",
+			"sub_path": "filament/Bambu PLA Metal @BBL A1 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA Metal @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Metal @BBL A1.json"
+		},
+		{
+			"name": "Bambu PLA Metal @DMAG Nova Mini 0.2 nozzle",
+			"sub_path": "filament/Bambu PLA Metal @BBL A1M 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA Metal @DMAG Nova Mini 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Metal @BBL A1M.json"
+		},
+		{
+			"name": "Bambu PLA Metal @DMAG Nova 250 Series 0.2 nozzle",
+			"sub_path": "filament/Bambu PLA Metal @BBL X1C 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA Metal @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Metal @BBL X1C.json"
+		},
+		{
+			"name": "Bambu PLA Silk @base",
+			"sub_path": "filament/Bambu PLA Silk @base.json"
+		},
+		{
+			"name": "Bambu PLA Silk @DMAG Nova 0.2 nozzle",
+			"sub_path": "filament/Bambu PLA Silk @BBL A1 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA Silk @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Silk @BBL A1.json"
+		},
+		{
+			"name": "Bambu PLA Silk @DMAG Nova Mini 0.2 nozzle",
+			"sub_path": "filament/Bambu PLA Silk @BBL A1M 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA Silk @DMAG Nova Mini 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Silk @BBL A1M.json"
+		},
+		{
+			"name": "Bambu PLA Silk @DMAG Nova 250 Series 0.2 nozzle",
+			"sub_path": "filament/Bambu PLA Silk @BBL X1C 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA Silk @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Silk @BBL X1C.json"
+		},
+		{
+			"name": "Bambu PLA Silk+ @base",
+			"sub_path": "filament/Bambu PLA Silk+ @base.json"
+		},
+		{
+			"name": "Bambu PLA Silk+ @DMAG Nova 0.2 nozzle",
+			"sub_path": "filament/Bambu PLA Silk+ @BBL A1 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA Silk+ @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Silk+ @BBL A1.json"
+		},
+		{
+			"name": "Bambu PLA Silk+ @DMAG Nova Mini 0.2 nozzle",
+			"sub_path": "filament/Bambu PLA Silk+ @BBL A1M 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA Silk+ @DMAG Nova Mini 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Silk+ @BBL A1M.json"
+		},
+		{
+			"name": "Bambu PLA Silk+ @DMAG Nova 250 Series 0.2 nozzle",
+			"sub_path": "filament/Bambu PLA Silk+ @BBL X1C 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA Silk+ @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Silk+ @BBL X1C.json"
+		},
+		{
+			"name": "Bambu PLA Sparkle @base",
+			"sub_path": "filament/Bambu PLA Sparkle @base.json"
+		},
+		{
+			"name": "Bambu PLA Sparkle @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Sparkle @BBL A1.json"
+		},
+		{
+			"name": "Bambu PLA Sparkle @DMAG Nova Mini 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Sparkle @BBL A1M.json"
+		},
+		{
+			"name": "Bambu PLA Sparkle @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Sparkle @BBL X1C.json"
+		},
+		{
+			"name": "Bambu PLA Tough @base",
+			"sub_path": "filament/Bambu PLA Tough @base.json"
+		},
+		{
+			"name": "Bambu PLA Tough @DMAG Nova 0.2 nozzle",
+			"sub_path": "filament/Bambu PLA Tough @BBL A1 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA Tough @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Tough @BBL A1.json"
+		},
+		{
+			"name": "Bambu PLA Tough @DMAG Nova Mini 0.2 nozzle",
+			"sub_path": "filament/Bambu PLA Tough @BBL A1M 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA Tough @DMAG Nova Mini 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Tough @BBL A1M.json"
+		},
+		{
+			"name": "Bambu PLA Tough @DMAG Nova 250 Series 0.2 nozzle",
+			"sub_path": "filament/Bambu PLA Tough @BBL X1C 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA Tough @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Tough @BBL X1C.json"
+		},
+		{
+			"name": "Bambu PLA Tough+ @base",
+			"sub_path": "filament/Bambu PLA Tough+ @base.json"
+		},
+		{
+			"name": "Bambu PLA Tough+ @DMAG Nova 0.2 nozzle",
+			"sub_path": "filament/Bambu PLA Tough+ @BBL A1 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA Tough+ @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Tough+ @BBL A1.json"
+		},
+		{
+			"name": "Bambu PLA Tough+ @DMAG Nova Mini 0.2 nozzle",
+			"sub_path": "filament/Bambu PLA Tough+ @BBL A1M 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA Tough+ @DMAG Nova Mini 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Tough+ @BBL A1M.json"
+		},
+		{
+			"name": "Bambu PLA Tough+ @DMAG Nova 250 Series 0.2 nozzle",
+			"sub_path": "filament/Bambu PLA Tough+ @BBL X1C 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA Tough+ @DMAG Nova 250 Series 0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Tough+ @BBL X1C 0.8 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA Tough+ @DMAG Nova 250 Series 0.4+0.6 nozzle",
+			"sub_path": "filament/Bambu PLA Tough+ @BBL X1C.json"
+		},
+		{
+			"name": "Bambu PLA Translucent @base",
+			"sub_path": "filament/Bambu PLA Translucent @base.json"
+		},
+		{
+			"name": "Bambu PLA Translucent @DMAG Nova 0.2 nozzle",
+			"sub_path": "filament/Bambu PLA Translucent @BBL A1 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA Translucent @DMAG Nova 0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Translucent @BBL A1 0.8 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA Translucent @DMAG Nova 0.4 nozzle",
+			"sub_path": "filament/Bambu PLA Translucent @BBL A1.json"
+		},
+		{
+			"name": "Bambu PLA Translucent @DMAG Nova Mini 0.2 nozzle",
+			"sub_path": "filament/Bambu PLA Translucent @BBL A1M 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA Translucent @DMAG Nova Mini 0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Translucent @BBL A1M 0.8 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA Translucent @DMAG Nova Mini 0.4 nozzle",
+			"sub_path": "filament/Bambu PLA Translucent @BBL A1M.json"
+		},
+		{
+			"name": "Bambu PLA Translucent @DMAG Nova 250 Series 0.2 nozzle",
+			"sub_path": "filament/Bambu PLA Translucent @BBL X1C 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA Translucent @DMAG Nova 250 Series 0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Translucent @BBL X1C 0.8 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA Translucent @DMAG Nova 250 Series 0.4 nozzle",
+			"sub_path": "filament/Bambu PLA Translucent @BBL X1C.json"
+		},
+		{
+			"name": "Bambu PLA Wood @base",
+			"sub_path": "filament/Bambu PLA Wood @base.json"
+		},
+		{
+			"name": "Bambu PLA Wood @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Wood @BBL A1.json"
+		},
+		{
+			"name": "Bambu PLA Wood @DMAG Nova Mini 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Wood @BBL A1M.json"
+		},
+		{
+			"name": "Bambu PLA Wood @DMAG Nova 250 Series 0.8 nozzle",
+			"sub_path": "filament/Bambu PLA Wood @BBL X1C 0.8 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA Wood @DMAG Nova 250 Series 0.4+0.6 nozzle",
+			"sub_path": "filament/Bambu PLA Wood @BBL X1C.json"
+		},
+		{
+			"name": "Bambu PLA-CF @base",
+			"sub_path": "filament/Bambu PLA-CF @base.json"
+		},
+		{
+			"name": "Bambu PLA-CF @DMAG Nova 0.8 nozzle",
+			"sub_path": "filament/Bambu PLA-CF @BBL A1 0.8 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA-CF @DMAG Nova 0.4 nozzle",
+			"sub_path": "filament/Bambu PLA-CF @BBL A1.json"
+		},
+		{
+			"name": "Bambu PLA-CF @DMAG Nova Mini 0.8 nozzle",
+			"sub_path": "filament/Bambu PLA-CF @BBL A1M 0.8 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA-CF @DMAG Nova Mini 0.4 nozzle",
+			"sub_path": "filament/Bambu PLA-CF @BBL A1M.json"
+		},
+		{
+			"name": "Bambu PLA-CF @DMAG Nova 250 Series 0.8 nozzle",
+			"sub_path": "filament/Bambu PLA-CF @BBL X1C 0.8 nozzle.json"
+		},
+		{
+			"name": "Bambu PLA-CF @DMAG Nova 250 Series 0.4 nozzle",
+			"sub_path": "filament/Bambu PLA-CF @BBL X1C.json"
+		},
+		{
+			"name": "fdm_filament_ppa",
+			"sub_path": "filament/fdm_filament_ppa.json"
+		},
+		{
+			"name": "Bambu PPA-CF @base",
+			"sub_path": "filament/Bambu PPA-CF @base.json"
+		},
+		{
+			"name": "Bambu PPA-CF @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PPA-CF @BBL X1C.json"
+		},
+		{
+			"name": "fdm_filament_pva",
+			"sub_path": "filament/fdm_filament_pva.json"
+		},
+		{
+			"name": "Bambu PVA @base",
+			"sub_path": "filament/Bambu PVA @base.json"
+		},
+		{
+			"name": "Bambu PVA @DMAG Nova 0.2 nozzle",
+			"sub_path": "filament/Bambu PVA @BBL A1 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PVA @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PVA @BBL A1.json"
+		},
+		{
+			"name": "Bambu PVA @DMAG Nova Mini 0.2 nozzle",
+			"sub_path": "filament/Bambu PVA @BBL A1M 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PVA @DMAG Nova Mini 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PVA @BBL A1M.json"
+		},
+		{
+			"name": "Bambu PVA @DMAG Nova 250 Series 0.2 nozzle",
+			"sub_path": "filament/Bambu PVA @BBL X1C 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu PVA @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu PVA @BBL X1C.json"
+		},
+		{
+			"name": "Bambu Support For PA/PET @base",
+			"sub_path": "filament/Bambu Support For PA PET @base.json"
+		},
+		{
+			"name": "Bambu Support For PA/PET @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu Support For PA PET @BBL A1.json"
+		},
+		{
+			"name": "Bambu Support For PA/PET @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu Support For PA PET @BBL X1C.json"
+		},
+		{
+			"name": "Bambu Support For PLA @base",
+			"sub_path": "filament/Bambu Support For PLA @base.json"
+		},
+		{
+			"name": "Bambu Support For PLA @DMAG Nova 0.2 nozzle",
+			"sub_path": "filament/Bambu Support For PLA @BBL A1 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu Support For PLA @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu Support For PLA @BBL A1.json"
+		},
+		{
+			"name": "Bambu Support For PLA @DMAG Nova Mini 0.2 nozzle",
+			"sub_path": "filament/Bambu Support For PLA @BBL A1M 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu Support For PLA @DMAG Nova Mini 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu Support For PLA @BBL A1M.json"
+		},
+		{
+			"name": "Bambu Support For PLA @DMAG Nova 250 Series 0.2 nozzle",
+			"sub_path": "filament/Bambu Support For PLA @BBL X1C 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu Support For PLA @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu Support For PLA @BBL X1C.json"
+		},
+		{
+			"name": "Bambu Support For PLA/PETG @base",
+			"sub_path": "filament/Bambu Support For PLA-PETG @base.json"
+		},
+		{
+			"name": "Bambu Support For PLA/PETG @DMAG Nova 0.2 nozzle",
+			"sub_path": "filament/Bambu Support For PLA-PETG @BBL A1 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu Support For PLA/PETG @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu Support For PLA-PETG @BBL A1.json"
+		},
+		{
+			"name": "Bambu Support For PLA/PETG @DMAG Nova Mini 0.2 nozzle",
+			"sub_path": "filament/Bambu Support For PLA-PETG @BBL A1M 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu Support For PLA/PETG @DMAG Nova Mini 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu Support For PLA-PETG @BBL A1M.json"
+		},
+		{
+			"name": "Bambu Support For PLA/PETG @DMAG Nova 250 Series 0.2 nozzle",
+			"sub_path": "filament/Bambu Support For PLA-PETG @BBL X1C 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu Support For PLA/PETG @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu Support For PLA-PETG @BBL X1C.json"
+		},
+		{
+			"name": "Bambu Support G @base",
+			"sub_path": "filament/Bambu Support G @base.json"
+		},
+		{
+			"name": "Bambu Support G @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu Support G @BBL A1.json"
+		},
+		{
+			"name": "Bambu Support G @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu Support G @BBL X1C.json"
+		},
+		{
+			"name": "Bambu Support W @base",
+			"sub_path": "filament/Bambu Support W @base.json"
+		},
+		{
+			"name": "Bambu Support W @DMAG Nova 0.2 nozzle",
+			"sub_path": "filament/Bambu Support W @BBL A1 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu Support W @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu Support W @BBL A1.json"
+		},
+		{
+			"name": "Bambu Support W @DMAG Nova Mini 0.2 nozzle",
+			"sub_path": "filament/Bambu Support W @BBL A1M 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu Support W @DMAG Nova Mini 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu Support W @BBL A1M.json"
+		},
+		{
+			"name": "Bambu Support W @DMAG Nova 250 Series 0.2 nozzle",
+			"sub_path": "filament/Bambu Support W @BBL X1C 0.2 nozzle.json"
+		},
+		{
+			"name": "Bambu Support W @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu Support W @BBL X1C.json"
+		},
+		{
+			"name": "Bambu Support for ABS @base",
+			"sub_path": "filament/Bambu Support for ABS @base.json"
+		},
+		{
+			"name": "Bambu Support for ABS @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu Support for ABS @BBL A1.json"
+		},
+		{
+			"name": "Bambu Support for ABS @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu Support for ABS @BBL X1C.json"
+		},
+		{
+			"name": "fdm_filament_tpu",
+			"sub_path": "filament/fdm_filament_tpu.json"
+		},
+		{
+			"name": "Bambu TPU 85A @base",
+			"sub_path": "filament/Bambu TPU 85A @base.json"
+		},
+		{
+			"name": "Bambu TPU 85A @DMAG Nova 250 Series 0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu TPU 85A @BBL X1C.json"
+		},
+		{
+			"name": "Bambu TPU 90A @base",
+			"sub_path": "filament/Bambu TPU 90A @base.json"
+		},
+		{
+			"name": "Bambu TPU 90A @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu TPU 90A @BBL A1.json"
+		},
+		{
+			"name": "Bambu TPU 90A @DMAG Nova Mini 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu TPU 90A @BBL A1M.json"
+		},
+		{
+			"name": "Bambu TPU 90A @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu TPU 90A @BBL X1C.json"
+		},
+		{
+			"name": "Bambu TPU 95A @base",
+			"sub_path": "filament/Bambu TPU 95A @base.json"
+		},
+		{
+			"name": "Bambu TPU 95A @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu TPU 95A @BBL A1.json"
+		},
+		{
+			"name": "Bambu TPU 95A @DMAG Nova Mini 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu TPU 95A @BBL A1M.json"
+		},
+		{
+			"name": "Bambu TPU 95A @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu TPU 95A @BBL X1C.json"
+		},
+		{
+			"name": "Bambu TPU 95A HF @base",
+			"sub_path": "filament/Bambu TPU 95A HF @base.json"
+		},
+		{
+			"name": "Bambu TPU 95A HF @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu TPU 95A HF @BBL A1.json"
+		},
+		{
+			"name": "Bambu TPU 95A HF @DMAG Nova Mini 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu TPU 95A HF @BBL A1M.json"
+		},
+		{
+			"name": "Bambu TPU 95A HF @DMAG Nova 250 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu TPU 95A HF @BBL P1S.json"
+		},
+		{
+			"name": "Bambu TPU 95A HF @DMAG Nova 250 Storm 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu TPU 95A HF @BBL X1C.json"
+		},
+		{
+			"name": "Bambu TPU for AMS @base",
+			"sub_path": "filament/Bambu TPU for AMS @base.json"
+		},
+		{
+			"name": "Bambu TPU for AMS @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu TPU for AMS @BBL A1.json"
+		},
+		{
+			"name": "Bambu TPU for AMS @DMAG Nova Mini 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu TPU for AMS @BBL A1M.json"
+		},
+		{
+			"name": "Bambu TPU for AMS @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Bambu TPU for AMS @BBL X1C.json"
+		},
+		{
+			"name": "Generic ABS @base",
+			"sub_path": "filament/Generic ABS @base.json"
+		},
+		{
+			"name": "Generic ABS @DMAG Nova 250 Series 0.2 nozzle",
+			"sub_path": "filament/Generic ABS @0.2 nozzle.json"
+		},
+		{
+			"name": "Generic ABS @DMAG Nova 0.2 nozzle",
+			"sub_path": "filament/Generic ABS @BBL A1 0.2 nozzle.json"
+		},
+		{
+			"name": "Generic ABS @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic ABS @BBL A1.json"
+		},
+		{
+			"name": "Generic ABS @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic ABS.json"
+		},
+		{
+			"name": "Generic ASA @base",
+			"sub_path": "filament/Generic ASA @base.json"
+		},
+		{
+			"name": "Generic ASA @DMAG Nova 250 Series 0.2 nozzle",
+			"sub_path": "filament/Generic ASA @0.2 nozzle.json"
+		},
+		{
+			"name": "Generic ASA @DMAG Nova 0.2 nozzle",
+			"sub_path": "filament/Generic ASA @BBL A1 0.2 nozzle.json"
+		},
+		{
+			"name": "Generic ASA @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic ASA @BBL A1.json"
+		},
+		{
+			"name": "Generic ASA @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic ASA.json"
+		},
+		{
+			"name": "fdm_filament_bvoh",
+			"sub_path": "filament/fdm_filament_bvoh.json"
+		},
+		{
+			"name": "Generic BVOH @base",
+			"sub_path": "filament/Generic BVOH @base.json"
+		},
+		{
+			"name": "Generic BVOH @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic BVOH @BBL A1.json"
+		},
+		{
+			"name": "Generic BVOH @DMAG Nova Mini 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic BVOH @BBL A1M.json"
+		},
+		{
+			"name": "Generic BVOH @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic BVOH @BBL X1C.json"
+		},
+		{
+			"name": "fdm_filament_eva",
+			"sub_path": "filament/fdm_filament_eva.json"
+		},
+		{
+			"name": "Generic EVA @base",
+			"sub_path": "filament/Generic EVA @base.json"
+		},
+		{
+			"name": "Generic EVA @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic EVA @BBL A1.json"
+		},
+		{
+			"name": "Generic EVA @DMAG Nova Mini 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic EVA @BBL A1M.json"
+		},
+		{
+			"name": "Generic EVA @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic EVA @BBL X1C.json"
+		},
+		{
+			"name": "fdm_filament_hips",
+			"sub_path": "filament/fdm_filament_hips.json"
+		},
+		{
+			"name": "Generic HIPS @base",
+			"sub_path": "filament/Generic HIPS @base.json"
+		},
+		{
+			"name": "Generic HIPS @DMAG Nova 0.2 nozzle",
+			"sub_path": "filament/Generic HIPS @BBL A1 0.2 nozzle.json"
+		},
+		{
+			"name": "Generic HIPS @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic HIPS @BBL A1.json"
+		},
+		{
+			"name": "Generic HIPS @DMAG Nova Mini 0.2 nozzle",
+			"sub_path": "filament/Generic HIPS @BBL A1M 0.2 nozzle.json"
+		},
+		{
+			"name": "Generic HIPS @DMAG Nova Mini 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic HIPS @BBL A1M.json"
+		},
+		{
+			"name": "Generic HIPS @DMAG Nova 250 Series 0.2 nozzle",
+			"sub_path": "filament/Generic HIPS @BBL X1C 0.2 nozzle.json"
+		},
+		{
+			"name": "Generic HIPS @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic HIPS @BBL X1C.json"
+		},
+		{
+			"name": "Generic PA @base",
+			"sub_path": "filament/Generic PA @base.json"
+		},
+		{
+			"name": "Generic PA @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PA.json"
+		},
+		{
+			"name": "Generic PA @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PA @BBL A1.json"
+		},
+		{
+			"name": "Generic PA-CF @base",
+			"sub_path": "filament/Generic PA-CF @base.json"
+		},
+		{
+			"name": "Generic PA-CF @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PA-CF.json"
+		},
+		{
+			"name": "Generic PA-CF @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PA-CF @BBL A1.json"
+		},
+		{
+			"name": "Generic PC @base",
+			"sub_path": "filament/Generic PC @base.json"
+		},
+		{
+			"name": "Generic PC @DMAG Nova 250 Storm 0.2 nozzle",
+			"sub_path": "filament/Generic PC @0.2 nozzle.json"
+		},
+		{
+			"name": "Generic PC @DMAG Nova 0.2 nozzle",
+			"sub_path": "filament/Generic PC @BBL A1 0.2 nozzle.json"
+		},
+		{
+			"name": "Generic PC @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PC @BBL A1.json"
+		},
+		{
+			"name": "Generic PC @DMAG Nova 250 0.2 nozzle",
+			"sub_path": "filament/Generic PC @BBL P1S 0.2 nozzle.json"
+		},
+		{
+			"name": "Generic PC @DMAG Nova 250 Storm 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PC.json"
+		},
+		{
+			"name": "Generic PC @DMAG Nova 250 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PC @BBL P1S.json"
+		},
+		{
+			"name": "fdm_filament_pctg",
+			"sub_path": "filament/fdm_filament_pctg.json"
+		},
+		{
+			"name": "Generic PCTG @base",
+			"sub_path": "filament/Generic PCTG @base.json"
+		},
+		{
+			"name": "Generic PCTG @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PCTG @BBL A1.json"
+		},
+		{
+			"name": "Generic PCTG @DMAG Nova Mini 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PCTG @BBL A1M.json"
+		},
+		{
+			"name": "Generic PCTG @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PCTG @BBL X1C.json"
+		},
+		{
+			"name": "fdm_filament_pe",
+			"sub_path": "filament/fdm_filament_pe.json"
+		},
+		{
+			"name": "Generic PE @base",
+			"sub_path": "filament/Generic PE @base.json"
+		},
+		{
+			"name": "Generic PE @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PE @BBL A1.json"
+		},
+		{
+			"name": "Generic PE @DMAG Nova Mini 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PE @BBL A1M.json"
+		},
+		{
+			"name": "Generic PE @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PE @BBL X1C.json"
+		},
+		{
+			"name": "Generic PE-CF @base",
+			"sub_path": "filament/Generic PE-CF @base.json"
+		},
+		{
+			"name": "Generic PE-CF @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PE-CF @BBL A1.json"
+		},
+		{
+			"name": "Generic PE-CF @DMAG Nova Mini 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PE-CF @BBL A1M.json"
+		},
+		{
+			"name": "Generic PE-CF @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PE-CF @BBL X1C.json"
+		},
+		{
+			"name": "Generic PETG @base",
+			"sub_path": "filament/Generic PETG @base.json"
+		},
+		{
+			"name": "Generic PETG @DMAG Nova 250 Series 0.2 nozzle",
+			"sub_path": "filament/Generic PETG @0.2 nozzle.json"
+		},
+		{
+			"name": "Generic PETG @DMAG Nova 0.2 nozzle",
+			"sub_path": "filament/Generic PETG @BBL A1 0.2 nozzle.json"
+		},
+		{
+			"name": "Generic PETG @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PETG @BBL A1.json"
+		},
+		{
+			"name": "Generic PETG @DMAG Nova Mini 0.2 nozzle",
+			"sub_path": "filament/Generic PETG @BBL A1M 0.2 nozzle.json"
+		},
+		{
+			"name": "Generic PETG @DMAG Nova Mini 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PETG @BBL A1M.json"
+		},
+		{
+			"name": "Generic PETG HF @base",
+			"sub_path": "filament/Generic PETG HF @base.json"
+		},
+		{
+			"name": "Generic PETG HF @DMAG Nova 0.2 nozzle",
+			"sub_path": "filament/Generic PETG HF @BBL A1 0.2 nozzle.json"
+		},
+		{
+			"name": "Generic PETG HF @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PETG HF @BBL A1.json"
+		},
+		{
+			"name": "Generic PETG HF @DMAG Nova Mini 0.2 nozzle",
+			"sub_path": "filament/Generic PETG HF @BBL A1M 0.2 nozzle.json"
+		},
+		{
+			"name": "Generic PETG HF @DMAG Nova Mini 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PETG HF @BBL A1M.json"
+		},
+		{
+			"name": "Generic PETG HF @DMAG Nova 250 Series 0.2 nozzle",
+			"sub_path": "filament/Generic PETG HF @BBL X1C 0.2 nozzle.json"
+		},
+		{
+			"name": "Generic PETG HF @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PETG HF @BBL X1C.json"
+		},
+		{
+			"name": "Generic PETG-CF @base",
+			"sub_path": "filament/Generic PETG-CF @base.json"
+		},
+		{
+			"name": "Generic PETG-CF @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PETG-CF @BBL A1.json"
+		},
+		{
+			"name": "Generic PETG-CF @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PETG-CF @BBL X1C.json"
+		},
+		{
+			"name": "Generic PETG @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PETG.json"
+		},
+		{
+			"name": "fdm_filament_pha",
+			"sub_path": "filament/fdm_filament_pha.json"
+		},
+		{
+			"name": "Generic PHA @base",
+			"sub_path": "filament/Generic PHA @base.json"
+		},
+		{
+			"name": "Generic PHA @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PHA @BBL A1.json"
+		},
+		{
+			"name": "Generic PHA @DMAG Nova Mini 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PHA @BBL A1M.json"
+		},
+		{
+			"name": "Generic PHA @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PHA @BBL X1C.json"
+		},
+		{
+			"name": "Generic PLA @base",
+			"sub_path": "filament/Generic PLA @base.json"
+		},
+		{
+			"name": "Generic PLA @DMAG Nova 250 Series 0.2 nozzle",
+			"sub_path": "filament/Generic PLA @0.2 nozzle.json"
+		},
+		{
+			"name": "Generic PLA @DMAG Nova 0.2 nozzle",
+			"sub_path": "filament/Generic PLA @BBL A1 0.2 nozzle.json"
+		},
+		{
+			"name": "Generic PLA @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PLA @BBL A1.json"
+		},
+		{
+			"name": "Generic PLA @DMAG Nova Mini 0.2 nozzle",
+			"sub_path": "filament/Generic PLA @BBL A1M 0.2 nozzle.json"
+		},
+		{
+			"name": "Generic PLA @DMAG Nova Mini 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PLA @BBL A1M.json"
+		},
+		{
+			"name": "Generic PLA High Speed @base",
+			"sub_path": "filament/Generic PLA High Speed @base.json"
+		},
+		{
+			"name": "Generic PLA High Speed @DMAG Nova 0.2 nozzle",
+			"sub_path": "filament/Generic PLA High Speed @BBL A1 0.2 nozzle.json"
+		},
+		{
+			"name": "Generic PLA High Speed @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PLA High Speed @BBL A1.json"
+		},
+		{
+			"name": "Generic PLA High Speed @DMAG Nova Mini 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PLA High Speed @BBL A1M.json"
+		},
+		{
+			"name": "Generic PLA High Speed @DMAG Nova Mini 0.2 nozzle",
+			"sub_path": "filament/Generic PLA High Speed @BBL A1M 0.2 nozzle.json"
+		},
+		{
+			"name": "Generic PLA High Speed @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PLA High Speed @BBL X1C.json"
+		},
+		{
+			"name": "Generic PLA High Speed @DMAG Nova 250 Series 0.2 nozzle",
+			"sub_path": "filament/Generic PLA High Speed @BBL X1C 0.2 nozzle.json"
+		},
+		{
+			"name": "Generic PLA Silk @base",
+			"sub_path": "filament/Generic PLA Silk @base.json"
+		},
+		{
+			"name": "Generic PLA Silk @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PLA Silk @BBL A1.json"
+		},
+		{
+			"name": "Generic PLA Silk @DMAG Nova Mini 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PLA Silk @BBL A1M.json"
+		},
+		{
+			"name": "Generic PLA Silk @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PLA Silk.json"
+		},
+		{
+			"name": "Generic PLA-CF @base",
+			"sub_path": "filament/Generic PLA-CF @base.json"
+		},
+		{
+			"name": "Generic PLA-CF @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PLA-CF @BBL A1.json"
+		},
+		{
+			"name": "Generic PLA-CF @DMAG Nova Mini 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PLA-CF @BBL A1M.json"
+		},
+		{
+			"name": "Generic PLA-CF @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PLA-CF.json"
+		},
+		{
+			"name": "Generic PLA @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PLA.json"
+		},
+		{
+			"name": "fdm_filament_pp",
+			"sub_path": "filament/fdm_filament_pp.json"
+		},
+		{
+			"name": "Generic PP @base",
+			"sub_path": "filament/Generic PP @base.json"
+		},
+		{
+			"name": "Generic PP @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PP @BBL A1.json"
+		},
+		{
+			"name": "Generic PP @DMAG Nova Mini 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PP @BBL A1M.json"
+		},
+		{
+			"name": "Generic PP @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PP @BBL X1C.json"
+		},
+		{
+			"name": "Generic PP-CF @base",
+			"sub_path": "filament/Generic PP-CF @base.json"
+		},
+		{
+			"name": "Generic PP-CF @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PP-CF @BBL A1.json"
+		},
+		{
+			"name": "Generic PP-CF @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PP-CF @BBL X1C.json"
+		},
+		{
+			"name": "Generic PP-GF @base",
+			"sub_path": "filament/Generic PP-GF @base.json"
+		},
+		{
+			"name": "Generic PP-GF @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PP-GF @BBL A1.json"
+		},
+		{
+			"name": "Generic PP-GF @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PP-GF @BBL X1C.json"
+		},
+		{
+			"name": "Generic PPA-CF @base",
+			"sub_path": "filament/Generic PPA-CF @base.json"
+		},
+		{
+			"name": "Generic PPA-CF @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PPA-CF @BBL X1C.json"
+		},
+		{
+			"name": "Generic PPA-GF @base",
+			"sub_path": "filament/Generic PPA-GF @base.json"
+		},
+		{
+			"name": "Generic PPA-GF @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PPA-GF @BBL X1C.json"
+		},
+		{
+			"name": "Generic PVA @base",
+			"sub_path": "filament/Generic PVA @base.json"
+		},
+		{
+			"name": "Generic PVA @DMAG Nova 250 Series 0.2 nozzle",
+			"sub_path": "filament/Generic PVA @0.2 nozzle.json"
+		},
+		{
+			"name": "Generic PVA @DMAG Nova 0.2 nozzle",
+			"sub_path": "filament/Generic PVA @BBL A1 0.2 nozzle.json"
+		},
+		{
+			"name": "Generic PVA @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PVA @BBL A1.json"
+		},
+		{
+			"name": "Generic PVA @DMAG Nova Mini 0.2 nozzle",
+			"sub_path": "filament/Generic PVA @BBL A1M 0.2 nozzle.json"
+		},
+		{
+			"name": "Generic PVA @DMAG Nova Mini 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PVA @BBL A1M.json"
+		},
+		{
+			"name": "Generic PVA @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic PVA.json"
+		},
+		{
+			"name": "fdm_filament_sbs",
+			"sub_path": "filament/fdm_filament_sbs.json"
+		},
+		{
+			"name": "Generic SBS @base",
+			"sub_path": "filament/Generic SBS @base.json"
+		},
+		{
+			"name": "Generic SBS @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic SBS.json"
+		},
+		{
+			"name": "Generic TPU @base",
+			"sub_path": "filament/Generic TPU @base.json"
+		},
+		{
+			"name": "Generic TPU @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic TPU.json"
+		},
+		{
+			"name": "Generic TPU @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic TPU @BBL A1.json"
+		},
+		{
+			"name": "Generic TPU @DMAG Nova Mini 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic TPU @BBL A1M.json"
+		},
+		{
+			"name": "Generic TPU for AMS @base",
+			"sub_path": "filament/Generic TPU for AMS @base.json"
+		},
+		{
+			"name": "Generic TPU for AMS @DMAG Nova 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic TPU for AMS @BBL A1.json"
+		},
+		{
+			"name": "Generic TPU for AMS @DMAG Nova Mini 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic TPU for AMS @BBL A1M.json"
+		},
+		{
+			"name": "Generic TPU for AMS @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+			"sub_path": "filament/Generic TPU for AMS @BBL X1C.json"
+		}
+	],
+	"machine_list": [
+		{
+			"name": "fdm_machine_common",
+			"sub_path": "machine/fdm_machine_common.json"
+		},
+		{
+			"name": "fdm_bbl_3dp_001_common",
+			"sub_path": "machine/fdm_bbl_3dp_001_common.json"
+		},
+		{
+			"name": "DMAG Nova 0.4 nozzle",
+			"sub_path": "machine/Bambu Lab A1 0.4 nozzle.json"
+		},
+		{
+			"name": "DMAG Nova 0.2 nozzle",
+			"sub_path": "machine/Bambu Lab A1 0.2 nozzle.json"
+		},
+		{
+			"name": "DMAG Nova 0.6 nozzle",
+			"sub_path": "machine/Bambu Lab A1 0.6 nozzle.json"
+		},
+		{
+			"name": "DMAG Nova 0.8 nozzle",
+			"sub_path": "machine/Bambu Lab A1 0.8 nozzle.json"
+		},
+		{
+			"name": "DMAG Nova Mini 0.4 nozzle",
+			"sub_path": "machine/Bambu Lab A1 mini 0.4 nozzle.json"
+		},
+		{
+			"name": "DMAG Nova Mini 0.2 nozzle",
+			"sub_path": "machine/Bambu Lab A1 mini 0.2 nozzle.json"
+		},
+		{
+			"name": "DMAG Nova Mini 0.6 nozzle",
+			"sub_path": "machine/Bambu Lab A1 mini 0.6 nozzle.json"
+		},
+		{
+			"name": "DMAG Nova Mini 0.8 nozzle",
+			"sub_path": "machine/Bambu Lab A1 mini 0.8 nozzle.json"
+		},
+		{
+			"name": "DMAG Nova Max 0.4 nozzle",
+			"sub_path": "machine/Bambu Lab P1S 0.4 nozzle (Nova Max).json"
+		},
+		{
+			"name": "DMAG Nova Max 0.2 nozzle",
+			"sub_path": "machine/Bambu Lab P1S 0.2 nozzle (Nova Max).json"
+		},
+		{
+			"name": "DMAG Nova 250 0.4 nozzle",
+			"sub_path": "machine/Bambu Lab P1S 0.4 nozzle.json"
+		},
+		{
+			"name": "DMAG Nova 250 0.2 nozzle",
+			"sub_path": "machine/Bambu Lab P1S 0.2 nozzle.json"
+		},
+		{
+			"name": "DMAG Nova Max 0.6 nozzle",
+			"sub_path": "machine/Bambu Lab P1S 0.6 nozzle (Nova Max).json"
+		},
+		{
+			"name": "DMAG Nova 250 0.6 nozzle",
+			"sub_path": "machine/Bambu Lab P1S 0.6 nozzle.json"
+		},
+		{
+			"name": "DMAG Nova Max 0.8 nozzle",
+			"sub_path": "machine/Bambu Lab P1S 0.8 nozzle (Nova Max).json"
+		},
+		{
+			"name": "DMAG Nova 250 0.8 nozzle",
+			"sub_path": "machine/Bambu Lab P1S 0.8 nozzle.json"
+		},
+		{
+			"name": "DMAG Nova 250 Storm 0.4 nozzle",
+			"sub_path": "machine/Bambu Lab X1 Carbon 0.4 nozzle.json"
+		},
+		{
+			"name": "DMAG Nova 250 Storm 0.2 nozzle",
+			"sub_path": "machine/Bambu Lab X1 Carbon 0.2 nozzle.json"
+		},
+		{
+			"name": "DMAG Nova 250 Storm 0.6 nozzle",
+			"sub_path": "machine/Bambu Lab X1 Carbon 0.6 nozzle.json"
+		},
+		{
+			"name": "DMAG Nova 250 Storm 0.8 nozzle",
+			"sub_path": "machine/Bambu Lab X1 Carbon 0.8 nozzle.json"
+		}
+	]
+}

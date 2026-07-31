@@ -1,0 +1,21 @@
+{
+	"type": "filament",
+	"name": "DMAG PETG PRO @Pulsar V2 Storm 250",
+	"inherits": "Elegoo PETG @base",
+	"from": "system",
+	"setting_id": "ADLcWU2wDYdXUM0F",
+	"instantiation": "true",
+	"pressure_advance": [
+		"0.024"
+	],
+	"overhang_fan_threshold": [
+		"50%"
+	],
+	"compatible_printers": [
+		"DMAG Pulsar V2 Storm 250 0.2 nozzle",
+		"DMAG Pulsar V2 Storm 250 0.4 nozzle",
+		"DMAG Pulsar V2 Storm 250 0.6 nozzle",
+		"DMAG Pulsar V2 Storm 250 0.8 nozzle"
+	],
+	"renamed_from": "Elegoo PETG PRO @EC"
+}

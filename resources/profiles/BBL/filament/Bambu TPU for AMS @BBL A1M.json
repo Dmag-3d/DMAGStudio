@@ -1,0 +1,25 @@
+{
+	"type": "filament",
+	"name": "Bambu TPU for AMS @DMAG Nova Mini 0.4+0.6+0.8 nozzle",
+	"inherits": "Bambu TPU for AMS @base",
+	"from": "system",
+	"setting_id": "GFSU02_03",
+	"instantiation": "true",
+	"fan_max_speed": [
+		"40"
+	],
+	"filament_deretraction_speed": [
+		"nil"
+	],
+	"filament_retraction_length": [
+		"0.4"
+	],
+	"filament_retraction_speed": [
+		"nil"
+	],
+	"compatible_printers": [
+		"DMAG Nova Mini 0.4 nozzle",
+		"DMAG Nova Mini 0.6 nozzle",
+		"DMAG Nova Mini 0.8 nozzle"
+	]
+}

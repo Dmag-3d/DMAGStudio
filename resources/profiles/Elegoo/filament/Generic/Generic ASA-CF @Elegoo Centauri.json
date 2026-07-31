@@ -1,0 +1,26 @@
+{
+	"type": "filament",
+	"name": "Generic ASA-CF @DMAG Pulsar V2 Storm 250",
+	"inherits": "Generic ASA @base",
+	"from": "system",
+	"setting_id": "S5kHIMcORjlPRnVs",
+	"instantiation": "true",
+	"filament_type": [
+		"ASA-CF"
+	],
+	"fan_cooling_layer_time": [
+		"25"
+	],
+	"fan_max_speed": [
+		"60"
+	],
+	"slow_down_layer_time": [
+		"4"
+	],
+	"compatible_printers": [
+		"DMAG Pulsar V2 Storm 250 0.4 nozzle",
+		"DMAG Pulsar V2 Storm 250 0.6 nozzle",
+		"DMAG Pulsar V2 Storm 250 0.8 nozzle"
+	],
+	"renamed_from": "Generic ASA-CF @Elegoo Centauri"
+}

@@ -1,0 +1,11 @@
+{
+	"type": "filament",
+	"name": "Bambu ASA-CF @DMAG Nova 0.4 nozzle",
+	"inherits": "Bambu ASA-CF @base",
+	"from": "system",
+	"setting_id": "GFSB51_04",
+	"instantiation": "true",
+	"compatible_printers": [
+		"DMAG Nova 0.4 nozzle"
+	]
+}

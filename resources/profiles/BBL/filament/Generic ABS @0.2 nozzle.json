@@ -1,0 +1,16 @@
+{
+	"type": "filament",
+	"name": "Generic ABS @DMAG Nova 250 Series 0.2 nozzle",
+	"inherits": "Generic ABS @base",
+	"from": "system",
+	"setting_id": "GFSB99_00",
+	"instantiation": "true",
+	"filament_max_volumetric_speed": [
+		"2"
+	],
+	"compatible_printers": [
+		"DMAG Nova 250 Storm 0.2 nozzle",
+		"DMAG Nova 250 0.2 nozzle",
+		"DMAG Nova Max 0.2 nozzle"
+	]
+}

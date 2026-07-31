@@ -1,0 +1,21 @@
+{
+	"type": "filament",
+	"name": "DMAG TPU 95A @Pulsar V2 Storm 250",
+	"inherits": "Elegoo TPU @base",
+	"from": "system",
+	"setting_id": "hqmWADQDYWBuniTB",
+	"instantiation": "true",
+	"filament_max_volumetric_speed": [
+		"3.2"
+	],
+	"pressure_advance": [
+		"0.024"
+	],
+	"compatible_printers": [
+		"DMAG Pulsar V2 Storm 250 0.2 nozzle",
+		"DMAG Pulsar V2 Storm 250 0.4 nozzle",
+		"DMAG Pulsar V2 Storm 250 0.6 nozzle",
+		"DMAG Pulsar V2 Storm 250 0.8 nozzle"
+	],
+	"renamed_from": "Elegoo TPU 95A @EC"
+}

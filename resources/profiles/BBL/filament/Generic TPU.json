@@ -1,0 +1,19 @@
+{
+	"type": "filament",
+	"name": "Generic TPU @DMAG Nova 250 Series 0.4+0.6+0.8 nozzle",
+	"inherits": "Generic TPU @base",
+	"from": "system",
+	"setting_id": "GFSR99",
+	"instantiation": "true",
+	"compatible_printers": [
+		"DMAG Nova 250 Storm 0.4 nozzle",
+		"DMAG Nova 250 Storm 0.6 nozzle",
+		"DMAG Nova 250 Storm 0.8 nozzle",
+		"DMAG Nova 250 0.4 nozzle",
+		"DMAG Nova Max 0.4 nozzle",
+		"DMAG Nova 250 0.6 nozzle",
+		"DMAG Nova Max 0.6 nozzle",
+		"DMAG Nova 250 0.8 nozzle",
+		"DMAG Nova Max 0.8 nozzle"
+	]
+}

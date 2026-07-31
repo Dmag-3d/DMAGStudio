@@ -1,0 +1,30 @@
+{
+	"type": "filament",
+	"name": "Bambu PC @DMAG Nova 250 0.4 nozzle",
+	"inherits": "Bambu PC @DMAG Nova 250 Storm 0.4 nozzle",
+	"from": "system",
+	"setting_id": "GFSC00_05",
+	"instantiation": "true",
+	"eng_plate_temp": [
+		"100"
+	],
+	"eng_plate_temp_initial_layer": [
+		"100"
+	],
+	"hot_plate_temp": [
+		"100"
+	],
+	"hot_plate_temp_initial_layer": [
+		"100"
+	],
+	"textured_plate_temp": [
+		"100"
+	],
+	"textured_plate_temp_initial_layer": [
+		"100"
+	],
+	"compatible_printers": [
+		"DMAG Nova 250 0.4 nozzle",
+		"DMAG Nova Max 0.4 nozzle"
+	]
+}

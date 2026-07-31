@@ -238,7 +238,7 @@ function CreateVendorBlock(vendorName)
 {
 	let alt = vendorName;
 	if( alt == "BBL" )
-		alt = "Bambu Lab";
+		alt = "Nova Series";
 	if( alt == "Custom")
 		alt = "Custom Printer";
 	if( alt == "Other")

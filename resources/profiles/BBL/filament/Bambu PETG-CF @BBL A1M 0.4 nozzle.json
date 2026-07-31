@@ -1,0 +1,14 @@
+{
+	"type": "filament",
+	"name": "Bambu PETG-CF @DMAG Nova Mini 0.4 nozzle",
+	"inherits": "Bambu PETG-CF @DMAG Nova Mini 0.6+0.8 nozzle",
+	"from": "system",
+	"setting_id": "GFSG50_04",
+	"instantiation": "true",
+	"filament_max_volumetric_speed": [
+		"9"
+	],
+	"compatible_printers": [
+		"DMAG Nova Mini 0.4 nozzle"
+	]
+}

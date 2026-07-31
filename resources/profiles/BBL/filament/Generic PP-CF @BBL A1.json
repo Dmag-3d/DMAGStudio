@@ -1,0 +1,14 @@
+{
+	"type": "filament",
+	"name": "Generic PP-CF @DMAG Nova 0.4+0.6+0.8 nozzle",
+	"inherits": "Generic PP-CF @base",
+	"from": "system",
+	"setting_id": "GFSP96_01",
+	"instantiation": "true",
+	"description": "This is neither a commonly used filament, nor one of Bambu filaments, and it varies a lot from brand to brand. So, it's highly recommended to ask its vendor for suitable profile before printing and adjust some parameters according to its performances.",
+	"compatible_printers": [
+		"DMAG Nova 0.4 nozzle",
+		"DMAG Nova 0.6 nozzle",
+		"DMAG Nova 0.8 nozzle"
+	]
+}

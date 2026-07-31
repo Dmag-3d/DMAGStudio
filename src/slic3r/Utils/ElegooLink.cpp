@@ -117,7 +117,10 @@ namespace Slic3r {
 
         ElegooPrinterType classify_printer_model(const std::string& printer_model)
         {
-            if (!boost::algorithm::starts_with(printer_model, "Elegoo Centauri"))
+            // "Elegoo Centauri..." covers project files/presets saved before the DMAG rebrand;
+            // "DMAG Pulsar V2 Storm 250" is the current printer_model for the same hardware (base Centauri).
+            if (!boost::algorithm::starts_with(printer_model, "Elegoo Centauri") &&
+                !boost::algorithm::starts_with(printer_model, "DMAG Pulsar V2 Storm 250"))
                 return ElegooPrinterType::Other;
 
             const auto last_char = printer_model.find_last_not_of(" \t\r\n");

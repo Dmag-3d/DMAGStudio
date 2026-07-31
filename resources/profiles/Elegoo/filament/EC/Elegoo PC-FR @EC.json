@@ -1,0 +1,42 @@
+{
+	"type": "filament",
+	"name": "DMAG PC-FR @Pulsar V2 Storm 250",
+	"inherits": "Elegoo PC @base",
+	"from": "system",
+	"setting_id": "DOX4jdBlUuiFx27J",
+	"instantiation": "true",
+	"pressure_advance": [
+		"0.024"
+	],
+	"nozzle_temperature": [
+		"280"
+	],
+	"nozzle_temperature_initial_layer": [
+		"280"
+	],
+	"nozzle_temperature_range_high": [
+		"290"
+	],
+	"nozzle_temperature_range_low": [
+		"260"
+	],
+	"slow_down_layer_time": [
+		"10"
+	],
+	"fan_max_speed": [
+		"40"
+	],
+	"filament_density": [
+		"1.1"
+	],
+	"filament_max_volumetric_speed": [
+		"18"
+	],
+	"compatible_printers": [
+		"DMAG Pulsar V2 Storm 250 0.2 nozzle",
+		"DMAG Pulsar V2 Storm 250 0.4 nozzle",
+		"DMAG Pulsar V2 Storm 250 0.6 nozzle",
+		"DMAG Pulsar V2 Storm 250 0.8 nozzle"
+	],
+	"renamed_from": "Elegoo PC-FR @EC"
+}

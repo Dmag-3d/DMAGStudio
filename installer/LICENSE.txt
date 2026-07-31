@@ -1,0 +1,30 @@
+DMAG Studio Software License
+
+Copyright © 2026 DMAG 3D. All Rights Reserved.
+
+Thank you for choosing DMAG Studio.
+
+This software is intended for operating and preparing print jobs for supported DMAG 3D printers.
+
+Please read the following before using this software:
+
+• Use this software responsibly and only for its intended purpose.
+• Always verify printer settings before starting a print.
+• Ensure your printer is operated in a safe environment.
+• DMAG 3D is not responsible for damage caused by incorrect printer configuration, improper machine operation, hardware modifications, or misuse of the software.
+• Unauthorized copying, modification, redistribution, reverse engineering, or resale of this software is prohibited without written permission from DMAG 3D.
+• This software is provided "as is" without any express or implied warranty.
+
+By installing and using DMAG Studio, you agree to the above terms.
+
+For support or business inquiries:
+
+DMAG 3D
+Bikaner, Rajasthan, India
+
+Email: dmagwholesale@gmail.com
+
+Instagram:
+https://www.instagram.com/d_mag_3d
+
+© 2026 DMAG 3D. All Rights Reserved.
